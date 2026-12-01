@@ -179,53 +179,53 @@ FROM TABLE(GENERATOR(ROWCOUNT => 36));
 -- -----------------------------------------------------------------------------
 -- Catalog metadata: each table and column, the lowest tier that sees it, and its meaning.
 CREATE OR REPLACE TABLE OPS.PRODUCT_TABLES (
-  table_name VARCHAR, display_name VARCHAR, min_tier VARCHAR, refresh_cadence VARCHAR, grain VARCHAR, description VARCHAR
+  position INT, table_name VARCHAR, display_name VARCHAR, min_tier VARCHAR, refresh_cadence VARCHAR, grain VARCHAR, description VARCHAR
 ) COMMENT = 'Product catalog: one row per shared table';
 INSERT INTO OPS.PRODUCT_TABLES VALUES
-  ('COMPANY_REFERENCE', 'Company reference', 'Basic', 'Weekly', 'One row per issuer', 'Issuer master: name, ticker, sector, country, region and market-cap band.'),
-  ('DAILY_PRICES', 'Daily prices', 'Basic', 'Daily', 'Issuer and trade date', 'Weekday close, volume and VWAP. Basic sees the last 90 days; Standard and Premium see two years.'),
-  ('FUNDAMENTALS_QUARTERLY', 'Quarterly fundamentals', 'Basic', 'Quarterly', 'Issuer and fiscal quarter', 'Revenue, EBITDA, net income, EPS, net debt and analyst-adjusted EBITDA, USD millions.'),
-  ('ESG_SCORES', 'ESG scores', 'Basic', 'Monthly', 'Issuer and month', 'Overall ESG score with pillar scores, carbon intensity and a controversy flag.'),
-  ('CREDIT_EVENTS', 'Credit events', 'Premium', 'Daily', 'One row per event', 'Rating actions, outlook changes and covenant waivers.');
+  (1, 'COMPANY_REFERENCE', 'Company reference', 'Basic', 'Weekly', 'One row per issuer', 'Issuer master: name, ticker, sector, country, region and market-cap band.'),
+  (2, 'DAILY_PRICES', 'Daily prices', 'Basic', 'Daily', 'Issuer and trade date', 'Weekday close, volume and VWAP. Basic sees the last 90 days; Standard and Premium see two years.'),
+  (3, 'FUNDAMENTALS_QUARTERLY', 'Quarterly fundamentals', 'Basic', 'Quarterly', 'Issuer and fiscal quarter', 'Revenue, EBITDA, net income, EPS, net debt and analyst-adjusted EBITDA, USD millions.'),
+  (4, 'ESG_SCORES', 'ESG scores', 'Basic', 'Monthly', 'Issuer and month', 'Overall ESG score with pillar scores, carbon intensity and a controversy flag.'),
+  (5, 'CREDIT_EVENTS', 'Credit events', 'Premium', 'Daily', 'One row per event', 'Rating actions, outlook changes and covenant waivers.');
 
 CREATE OR REPLACE TABLE OPS.PRODUCT_COLUMNS (
-  table_name VARCHAR, column_name VARCHAR, data_type VARCHAR, min_tier VARCHAR, description VARCHAR
+  position INT, table_name VARCHAR, column_name VARCHAR, data_type VARCHAR, min_tier VARCHAR, description VARCHAR
 ) COMMENT = 'Product catalog: one row per shared column with the lowest tier that sees it unmasked';
 INSERT INTO OPS.PRODUCT_COLUMNS VALUES
-  ('COMPANY_REFERENCE','ISSUER_ID','VARCHAR','Basic','Northwind issuer identifier'),
-  ('COMPANY_REFERENCE','ISSUER_NAME','VARCHAR','Basic','Issuer legal name'),
-  ('COMPANY_REFERENCE','TICKER','VARCHAR','Basic','Primary listing ticker'),
-  ('COMPANY_REFERENCE','SECTOR','VARCHAR','Basic','Sector (8 sectors)'),
-  ('COMPANY_REFERENCE','COUNTRY','VARCHAR','Basic','Country of incorporation, ISO alpha-2'),
-  ('COMPANY_REFERENCE','REGION','VARCHAR','Basic','North America, EMEA or APAC'),
-  ('COMPANY_REFERENCE','MARKET_CAP_BAND','VARCHAR','Basic','Large, Mid or Small'),
-  ('DAILY_PRICES','ISSUER_ID','VARCHAR','Basic','Northwind issuer identifier'),
-  ('DAILY_PRICES','TRADE_DATE','DATE','Basic','Trade date (weekdays)'),
-  ('DAILY_PRICES','CLOSE_PX','NUMBER','Basic','Closing price, local currency'),
-  ('DAILY_PRICES','VOLUME','NUMBER','Basic','Shares traded'),
-  ('DAILY_PRICES','VWAP','NUMBER','Premium','Volume-weighted average price'),
-  ('FUNDAMENTALS_QUARTERLY','ISSUER_ID','VARCHAR','Basic','Northwind issuer identifier'),
-  ('FUNDAMENTALS_QUARTERLY','FISCAL_QUARTER','VARCHAR','Basic','Fiscal quarter, e.g. 2026-Q3'),
-  ('FUNDAMENTALS_QUARTERLY','PERIOD_END','DATE','Basic','Quarter end date'),
-  ('FUNDAMENTALS_QUARTERLY','REVENUE_MUSD','NUMBER','Basic','Revenue, USD millions'),
-  ('FUNDAMENTALS_QUARTERLY','NET_INCOME_MUSD','NUMBER','Basic','Net income, USD millions'),
-  ('FUNDAMENTALS_QUARTERLY','EBITDA_MUSD','NUMBER','Standard','EBITDA as reported, USD millions'),
-  ('FUNDAMENTALS_QUARTERLY','EPS','NUMBER','Standard','Earnings per share'),
-  ('FUNDAMENTALS_QUARTERLY','NET_DEBT_MUSD','NUMBER','Standard','Net debt, USD millions'),
-  ('FUNDAMENTALS_QUARTERLY','ADJ_EBITDA_MUSD','NUMBER','Premium','Analyst-adjusted EBITDA, USD millions'),
-  ('ESG_SCORES','ISSUER_ID','VARCHAR','Basic','Northwind issuer identifier'),
-  ('ESG_SCORES','AS_OF_MONTH','DATE','Basic','Score month'),
-  ('ESG_SCORES','ESG_SCORE','NUMBER','Basic','Overall ESG score, 0-100, higher is better'),
-  ('ESG_SCORES','ENV_SCORE','NUMBER','Standard','Environmental pillar score, 0-100'),
-  ('ESG_SCORES','SOCIAL_SCORE','NUMBER','Standard','Social pillar score, 0-100'),
-  ('ESG_SCORES','GOV_SCORE','NUMBER','Standard','Governance pillar score, 0-100'),
-  ('ESG_SCORES','CARBON_INTENSITY','NUMBER','Premium','Tonnes CO2e per USD million revenue'),
-  ('ESG_SCORES','CONTROVERSY_FLAG','BOOLEAN','Premium','True when a material controversy is open that month'),
-  ('CREDIT_EVENTS','EVENT_ID','VARCHAR','Premium','Event identifier'),
-  ('CREDIT_EVENTS','ISSUER_ID','VARCHAR','Premium','Northwind issuer identifier'),
-  ('CREDIT_EVENTS','EVENT_DATE','DATE','Premium','Event date'),
-  ('CREDIT_EVENTS','EVENT_TYPE','VARCHAR','Premium','Downgrade, Upgrade, Outlook change or Covenant waiver'),
-  ('CREDIT_EVENTS','SEVERITY','VARCHAR','Premium','Low, Medium or High');
+  (1,'COMPANY_REFERENCE','ISSUER_ID','VARCHAR','Basic','Northwind issuer identifier'),
+  (2,'COMPANY_REFERENCE','ISSUER_NAME','VARCHAR','Basic','Issuer legal name'),
+  (3,'COMPANY_REFERENCE','TICKER','VARCHAR','Basic','Primary listing ticker'),
+  (4,'COMPANY_REFERENCE','SECTOR','VARCHAR','Basic','Sector (8 sectors)'),
+  (5,'COMPANY_REFERENCE','COUNTRY','VARCHAR','Basic','Country of incorporation, ISO alpha-2'),
+  (6,'COMPANY_REFERENCE','REGION','VARCHAR','Basic','North America, EMEA or APAC'),
+  (7,'COMPANY_REFERENCE','MARKET_CAP_BAND','VARCHAR','Basic','Large, Mid or Small'),
+  (8,'DAILY_PRICES','ISSUER_ID','VARCHAR','Basic','Northwind issuer identifier'),
+  (9,'DAILY_PRICES','TRADE_DATE','DATE','Basic','Trade date (weekdays)'),
+  (10,'DAILY_PRICES','CLOSE_PX','NUMBER','Basic','Closing price, local currency'),
+  (11,'DAILY_PRICES','VOLUME','NUMBER','Basic','Shares traded'),
+  (12,'DAILY_PRICES','VWAP','NUMBER','Premium','Volume-weighted average price'),
+  (13,'FUNDAMENTALS_QUARTERLY','ISSUER_ID','VARCHAR','Basic','Northwind issuer identifier'),
+  (14,'FUNDAMENTALS_QUARTERLY','FISCAL_QUARTER','VARCHAR','Basic','Fiscal quarter, e.g. 2026-Q3'),
+  (15,'FUNDAMENTALS_QUARTERLY','PERIOD_END','DATE','Basic','Quarter end date'),
+  (16,'FUNDAMENTALS_QUARTERLY','REVENUE_MUSD','NUMBER','Basic','Revenue, USD millions'),
+  (17,'FUNDAMENTALS_QUARTERLY','NET_INCOME_MUSD','NUMBER','Basic','Net income, USD millions'),
+  (18,'FUNDAMENTALS_QUARTERLY','EBITDA_MUSD','NUMBER','Standard','EBITDA as reported, USD millions'),
+  (19,'FUNDAMENTALS_QUARTERLY','EPS','NUMBER','Standard','Earnings per share'),
+  (20,'FUNDAMENTALS_QUARTERLY','NET_DEBT_MUSD','NUMBER','Standard','Net debt, USD millions'),
+  (21,'FUNDAMENTALS_QUARTERLY','ADJ_EBITDA_MUSD','NUMBER','Premium','Analyst-adjusted EBITDA, USD millions'),
+  (22,'ESG_SCORES','ISSUER_ID','VARCHAR','Basic','Northwind issuer identifier'),
+  (23,'ESG_SCORES','AS_OF_MONTH','DATE','Basic','Score month'),
+  (24,'ESG_SCORES','ESG_SCORE','NUMBER','Basic','Overall ESG score, 0-100, higher is better'),
+  (25,'ESG_SCORES','ENV_SCORE','NUMBER','Standard','Environmental pillar score, 0-100'),
+  (26,'ESG_SCORES','SOCIAL_SCORE','NUMBER','Standard','Social pillar score, 0-100'),
+  (27,'ESG_SCORES','GOV_SCORE','NUMBER','Standard','Governance pillar score, 0-100'),
+  (28,'ESG_SCORES','CARBON_INTENSITY','NUMBER','Premium','Tonnes CO2e per USD million revenue'),
+  (29,'ESG_SCORES','CONTROVERSY_FLAG','BOOLEAN','Premium','True when a material controversy is open that month'),
+  (30,'CREDIT_EVENTS','EVENT_ID','VARCHAR','Premium','Event identifier'),
+  (31,'CREDIT_EVENTS','ISSUER_ID','VARCHAR','Premium','Northwind issuer identifier'),
+  (32,'CREDIT_EVENTS','EVENT_DATE','DATE','Premium','Event date'),
+  (33,'CREDIT_EVENTS','EVENT_TYPE','VARCHAR','Premium','Downgrade, Upgrade, Outlook change or Covenant waiver'),
+  (34,'CREDIT_EVENTS','SEVERITY','VARCHAR','Premium','Low, Medium or High');
 
 CREATE OR REPLACE TABLE OPS.TIERS (tier VARCHAR, tier_rank INT, database_role VARCHAR, share_name VARCHAR, list_price_usd NUMBER(12,0), description VARCHAR)
   COMMENT = 'Product tiers. List prices are synthetic and only used to size upsell and renewal exposure';
@@ -315,6 +315,9 @@ CREATE OR REPLACE SEMANTIC VIEW PRODUCT.ISSUER_INTELLIGENCE_SV
     fq.net_debt_musd AS net_debt_musd COMMENT = 'Net debt, USD millions (Standard tier and above)',
     esg.esg_score AS esg_score COMMENT = 'Overall ESG score 0-100, higher is better',
     esg.env_score AS env_score COMMENT = 'Environmental pillar score (Standard tier and above)',
+    esg.social_score AS social_score COMMENT = 'Social pillar score (Standard tier and above)',
+    esg.gov_score AS gov_score COMMENT = 'Governance pillar score (Standard tier and above)',
+    fq.eps AS eps COMMENT = 'Earnings per share (Standard tier and above)',
     esg.carbon_intensity AS carbon_intensity COMMENT = 'Tonnes CO2e per USD million revenue (Premium tier)'
   )
   DIMENSIONS (
@@ -326,7 +329,8 @@ CREATE OR REPLACE SEMANTIC VIEW PRODUCT.ISSUER_INTELLIGENCE_SV
     co.country AS country COMMENT = 'Country of incorporation, ISO alpha-2',
     px.trade_date AS trade_date,
     fq.fiscal_quarter AS fiscal_quarter COMMENT = 'e.g. 2026-Q3 (latest)',
-    esg.as_of_month AS as_of_month COMMENT = 'Score month; latest is 2026-11-01'
+    esg.as_of_month AS as_of_month COMMENT = 'Score month; latest is 2026-11-01',
+    esg.controversy_flag AS controversy_flag COMMENT = 'True when a material controversy is open that month (Premium tier)'
   )
   METRICS (
     fq.total_revenue AS SUM(fq.revenue_musd) COMMENT = 'Total revenue, USD millions',
@@ -475,7 +479,7 @@ SELECT c.consumer_id, c.consumer_name, c.tier, c.region, c.segment, c.customer_s
 FROM OPS.CONSUMERS c JOIN OPS.TIERS t ON t.tier = c.tier LEFT JOIN agg a ON a.consumer_id = c.consumer_id;
 
 CREATE OR REPLACE VIEW OPS.TABLE_USAGE COMMENT = 'Reads per table and column over the last 90 days' AS
-SELECT pc.table_name, pc.column_name, pc.min_tier,
+SELECT pc.position, pc.table_name, pc.column_name, pc.min_tier,
        COALESCE(SUM(u.queries), 0) AS reads_90d,
        COALESCE(SUM(IFF(u.masked_read, u.queries, 0)), 0) AS masked_reads_90d,
        COUNT(DISTINCT u.consumer_id) AS consumers_90d,

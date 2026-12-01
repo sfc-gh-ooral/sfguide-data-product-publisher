@@ -60,6 +60,7 @@ const SUMMARY_SQL = `SELECT consumer_id, consumer_name, tier, region, segment, T
 
 function pivotWeekly(rows: R[]): WeeklyPoint[] {
   const by = new Map<string, WeeklyPoint>();
+  rows.sort((a, b) => String(a.TABLE_NAME).localeCompare(String(b.TABLE_NAME)));
   for (const r of rows) {
     const w = String(r.WEEK);
     const p = by.get(w) ?? { week: w };
@@ -105,10 +106,10 @@ export const liveData: DppData = {
       const [cfg, tiers, tables, cols, fresh, ents, shares] = await Promise.all([
         query<R>('SELECT TO_VARCHAR(as_of_date) AS AS_OF, provider_name, product_name FROM OPS.CONFIG'),
         query<R>(`SELECT t.*, (SELECT COUNT(*) FROM OPS.CONSUMERS c WHERE c.tier = t.tier) AS CONSUMERS FROM OPS.TIERS t ORDER BY tier_rank`),
-        query<R>('SELECT * FROM OPS.PRODUCT_TABLES'),
-        query<R>('SELECT * FROM OPS.PRODUCT_COLUMNS'),
+        query<R>('SELECT * FROM OPS.PRODUCT_TABLES ORDER BY position'),
+        query<R>('SELECT * FROM OPS.PRODUCT_COLUMNS ORDER BY position'),
         query<R>('SELECT table_name, TO_VARCHAR(latest_date) AS LATEST_DATE, row_count FROM OPS.CATALOG_FRESHNESS'),
-        query<R>('SELECT * FROM OPS.ENTITLEMENTS ORDER BY consumer_id'),
+        query<R>('SELECT e.* FROM OPS.ENTITLEMENTS e JOIN OPS.PRODUCT_TABLES t USING (table_name) ORDER BY e.consumer_id, t.position'),
         query<R>("SHOW SHARES LIKE 'DPP_%'"),
       ]);
       const rank: Record<string, number> = { Basic: 1, Standard: 2, Premium: 3 };
@@ -227,8 +228,8 @@ export const liveData: DppData = {
         query<R>('SELECT TO_VARCHAR(as_of_date) AS AS_OF FROM OPS.CONFIG'),
         query<R>(SUMMARY_SQL + ' ORDER BY consumer_id'),
         query<R>('SELECT * FROM OPS.USAGE_SIGNALS ORDER BY sort_key, subject'),
-        query<R>('SELECT table_name, column_name, min_tier, reads_90d, masked_reads_90d, consumers_90d, TO_VARCHAR(last_read) AS LAST_READ FROM OPS.TABLE_USAGE ORDER BY table_name, reads_90d DESC'),
-        query<R>('SELECT * FROM OPS.REGION_TABLE_USAGE ORDER BY region, reads_90d DESC'),
+        query<R>('SELECT table_name, column_name, min_tier, reads_90d, masked_reads_90d, consumers_90d, TO_VARCHAR(last_read) AS LAST_READ FROM OPS.TABLE_USAGE ORDER BY position'),
+        query<R>('SELECT * FROM OPS.REGION_TABLE_USAGE ORDER BY region, reads_90d DESC, table_name'),
         query<R>(`SELECT TO_VARCHAR(DATE_TRUNC('week', usage_date)) AS WEEK, table_name, SUM(queries) AS READS
           FROM OPS.CONSUMER_USAGE WHERE usage_date >= '2026-06-01' GROUP BY 1, 2`),
       ]);
@@ -251,7 +252,7 @@ export const liveData: DppData = {
           FROM OPS.CONSUMER_USAGE WHERE consumer_id = ? AND usage_date >= '2026-06-01' GROUP BY 1, 2`, [id]),
         query<R>(`SELECT table_name, column_name, min_tier, SUM(queries) AS READS, BOOLOR_AGG(masked_read) AS MASKED
           FROM OPS.USAGE_ENRICHED WHERE consumer_id = ? AND usage_date > DATEADD(day, -30, (SELECT as_of_date FROM OPS.CONFIG))
-          GROUP BY 1, 2, 3 ORDER BY READS DESC LIMIT 8`, [id]),
+          GROUP BY 1, 2, 3 ORDER BY READS DESC, 1, 2 LIMIT 8`, [id]),
       ]);
       if (!cons.length) return null;
       return {
