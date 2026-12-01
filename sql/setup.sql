@@ -130,7 +130,7 @@ FROM w;
 
 CREATE OR REPLACE TABLE FUNDAMENTALS_QUARTERLY COMMENT = 'Quarterly fundamentals per issuer, USD millions (12 quarters)' AS
 WITH q AS (
-  SELECT SEQ4() AS i, LAST_DAY(DATEADD(quarter, SEQ4(), '2023-10-01'::DATE)) AS period_end FROM TABLE(GENERATOR(ROWCOUNT => 12))
+  SELECT SEQ4() AS i, LAST_DAY(DATEADD(quarter, SEQ4(), '2023-10-01'::DATE), 'quarter') AS period_end FROM TABLE(GENERATOR(ROWCOUNT => 12))
 ), b AS (
   SELECT c.issuer_id, q.i, q.period_end,
          (200 + OPS.U('rev' || c.issuer_id) * 4800) * POWER(1 + 0.005 + OPS.U('g' || c.issuer_id) * 0.02, q.i) * (0.96 + OPS.U('n' || c.issuer_id || q.i) * 0.08) AS rev,

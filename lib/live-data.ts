@@ -3,7 +3,7 @@
 // DPP_*_CONSUMER roles, each holding exactly one tier's database role. Server only.
 import { query } from './snowflake';
 import type {
-  AskAnswer, Catalog, Cell, ColumnInfo, ConsumerDetail, ConsumerSummary, DppData, ListingDraft,
+  AskAnswer, Catalog, Cell, ColumnInfo, ConsumerDetail, ConsumerSummary, DppData,
   MaskPreview, PreviewTable, Provenance, SemanticInfo, Signal, Tier, TierRows, Usage, WeeklyPoint,
 } from './dpp-data';
 import { TIERS } from './dpp-data';
@@ -118,7 +118,7 @@ export const liveData: DppData = {
         const tier = (TIERS.find((t) => name.includes(t.toUpperCase())) ?? 'Basic') as Tier;
         const to = String(s.to ?? '').trim();
         return {
-          name, tier, createdOn: String(s.created_on).slice(0, 10), consumerAccounts: to ? to.split(',').length : 0,
+          name, tier, createdOn: new Date(String(s.created_on)).toISOString().slice(0, 10), consumerAccounts: to ? to.split(',').length : 0,
           grants: grants.map((g) => `${g.privilege} on ${String(g.granted_on).toLowerCase().replace('_', ' ')} ${g.name}`),
         };
       }));

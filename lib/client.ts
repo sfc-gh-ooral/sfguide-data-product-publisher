@@ -11,7 +11,7 @@ async function call<T>(op: Op, args: unknown[]): Promise<T> {
   const res = await fetch('/api/data', { method: 'POST', headers: { 'Content-Type': 'application/json', ...(preferSample() ? { 'x-dpp-mode': 'sample' } : {}) }, body: JSON.stringify({ op, args }) });
   const json = await res.json();
   if (!res.ok) throw new Error(json.error ?? `Request failed (${res.status})`);
-  return json as T;
+  return (json && json.notFound ? null : json) as T;
 }
 
 const remote = new Proxy({} as DppData, {

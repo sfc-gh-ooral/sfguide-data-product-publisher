@@ -33,16 +33,16 @@ export function Shell({ children }: { children: React.ReactNode }) {
   return (
     <div className="min-h-screen flex flex-col">
       <header className="sticky top-0 z-30 border-b" style={{ background: 'var(--surface)', borderColor: 'var(--border)' }}>
-        <div className="max-w-[1320px] mx-auto px-4 sm:px-6 h-16 flex items-center gap-4">
-          <Link href="/" className="flex items-center gap-2.5 no-underline shrink-0">
+        <div className="max-w-[1320px] mx-auto px-4 sm:px-6 h-16 flex items-center gap-2 sm:gap-4">
+          <Link href="/" className="flex items-center gap-2 sm:gap-2.5 no-underline min-w-0">
             <Mark />
             <span className="leading-tight">
-              <span className="block text-[15px] font-semibold">Data Product Publisher</span>
-              <span className="block text-[11px] muted">Northwind Data · provider workspace</span>
+              <span className="block text-[13.5px] sm:text-[15px] font-semibold whitespace-nowrap">Data Product Publisher</span>
+              <span className="hidden sm:block text-[11px] muted">Northwind Data · provider workspace</span>
             </span>
           </Link>
           <nav aria-label="Main" className="hidden lg:flex items-center gap-1 mx-auto">{nav}</nav>
-          <div className="ml-auto lg:ml-0"><ModeChip /></div>
+          <div className="ml-auto lg:ml-0 shrink-0"><ModeChip /></div>
         </div>
         <nav aria-label="Main (mobile)" className="lg:hidden flex gap-1 overflow-x-auto px-3 pb-2">{nav}</nav>
       </header>

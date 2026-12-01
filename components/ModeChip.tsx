@@ -34,11 +34,11 @@ export function ModeChip() {
       <div className={`mode-switch ${live ? 'is-live' : 'is-sample'}`} role="radiogroup" aria-label="Data source">
         <button role="radio" aria-checked={!live} onClick={() => choose('sample')}
           title="Bundled synthetic data; AI answers are scripted samples">
-          <FlaskConical className="w-3.5 h-3.5" aria-hidden />Sample
+          <FlaskConical className="w-3.5 h-3.5 hidden sm:inline" aria-hidden />Sample
         </button>
         <button role="radio" aria-checked={live} onClick={() => choose('live')}
           title={configured ? 'Data and AI answers from your Snowflake account' : 'Needs a Snowflake connection'}>
-          {live && <span className="mode-dot" aria-hidden />}<Database className="w-3.5 h-3.5" aria-hidden />Live
+          {live && <span className="mode-dot" aria-hidden />}<Database className="w-3.5 h-3.5 hidden sm:inline" aria-hidden />Live
         </button>
       </div>
 
