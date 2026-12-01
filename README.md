@@ -4,7 +4,7 @@ Turn a proprietary dataset into a governed data product on Snowflake: package it
 
 **[Guide and screenshots](https://sfc-gh-ooral.github.io/sfguide-data-product-publisher/)** · **[Try it, no account needed](https://sfc-gh-ooral.github.io/sfguide-data-product-publisher/try/)**
 
-![Product catalog: three tiers with their shares and database roles, dataset freshness and the entitlement matrix](docs/images/01-catalog.png)
+![Product catalog: KPI tiles, three tier cards with their shares and database roles, and the first dataset freshness cards](docs/images/01-catalog.png)
 
 > Synthetic data and illustrative logic. Northwind Data (the provider), its 40 issuers and its 12 subscribers are fictional; list prices are invented. Not investment, pricing, legal or compliance advice.
 
