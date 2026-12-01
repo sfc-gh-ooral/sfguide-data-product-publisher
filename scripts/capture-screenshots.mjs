@@ -15,7 +15,8 @@ const browser = await chromium.launch();
 const page = await browser.newPage({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1, colorScheme: 'light' });
 const errors = [];
 page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
-const shot = async (name) => { await page.waitForTimeout(400); await page.screenshot({ path: `docs/images/${name}.png` }); console.log('captured', name); };
+const shot = async (name) => { await page.mouse.move(1430, 890); await page.waitForTimeout(400); await page.screenshot({ path: `docs/images/${name}.png` }); console.log('captured', name); };
+const toTop = (loc) => loc.evaluate((e) => window.scrollTo(0, e.getBoundingClientRect().top + window.scrollY - 110));
 const go = async (path) => { await page.goto(`${BASE}${path}`); await page.waitForLoadState('networkidle'); await page.waitForTimeout(900); };
 
 // 1. Catalog
@@ -29,8 +30,7 @@ await page.waitForTimeout(2600);
 await shot('02-package');
 
 // 3. Masking preview scrolled into view
-await page.getByRole('heading', { name: 'Masking preview by tier' }).scrollIntoViewIfNeeded();
-await page.evaluate(() => window.scrollBy(0, -90));
+await toTop(page.getByRole('heading', { name: 'Masking preview by tier' }));
 await shot('03-masking');
 
 // 4-5. Consumer preview: the carbon intensity question as Basic, then as Premium
@@ -54,8 +54,7 @@ await shot('07-usage-drawer');
 await page.keyboard.press('Escape');
 
 // 8. Usage further down: subscribers table and column reads
-await page.getByRole('heading', { name: 'Subscribers' }).scrollIntoViewIfNeeded();
-await page.evaluate(() => window.scrollBy(0, -90));
+await toTop(page.getByRole('heading', { name: 'Weekly reads by dataset' }));
 await shot('08-usage-subscribers');
 
 await browser.close();
