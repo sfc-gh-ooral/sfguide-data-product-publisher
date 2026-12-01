@@ -16,7 +16,7 @@ const TABS = [
 export function Mark({ size = 30 }: { size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 32 32" aria-hidden>
-      <rect width="32" height="32" rx="8" fill="var(--jade)" />
+      <rect width="32" height="32" rx="8" fill="#0B6B57" />
       <rect x="7" y="17" width="14" height="7" rx="2" fill="#FFFFFF" opacity=".55" />
       <rect x="9.5" y="12" width="14" height="7" rx="2" fill="#FFFFFF" opacity=".78" />
       <rect x="12" y="7" width="14" height="7" rx="2" fill="#FFFFFF" />

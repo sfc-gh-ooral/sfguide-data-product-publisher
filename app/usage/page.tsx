@@ -205,7 +205,7 @@ export default function UsagePage() {
                   <tbody>{TABLES.slice(0, 4).map((t) => (
                     <tr key={t}><td>{TABLE_LABEL[t]}</td>{regions.map((r) => {
                       const v = u.regions.find((x) => x.region === r && x.table === t)?.sharePct ?? 0;
-                      return <td key={r} className="text-right tabular" style={{ background: `color-mix(in srgb, var(--jade) ${Math.round(v * 0.8)}%, transparent)`, color: v > 55 ? 'var(--on-jade)' : undefined }}>{v.toFixed(1)}%</td>;
+                      return <td key={r} className="text-right tabular" style={{ background: `color-mix(in srgb, var(--jade) ${Math.min(45, Math.round(v * 0.55))}%, transparent)`, fontWeight: v >= 60 ? 700 : undefined }}>{v.toFixed(1)}%</td>;
                     })}</tr>))}</tbody>
                 </table>
               </div>
