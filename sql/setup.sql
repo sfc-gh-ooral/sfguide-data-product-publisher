@@ -142,8 +142,10 @@ WITH q AS (
 SELECT issuer_id, YEAR(period_end) || '-Q' || QUARTER(period_end) AS fiscal_quarter, period_end,
        ROUND(rev, 1)::NUMBER(12,1) AS revenue_musd,
        ROUND(rev * margin, 1)::NUMBER(12,1) AS ebitda_musd,
-       ROUND(rev * margin * 0.55, 1)::NUMBER(12,1) AS net_income_musd,
-       ROUND(rev * margin * 0.55 / shares_m, 2)::NUMBER(12,2) AS eps,
+       -- Net income (Basic) gets its own per-quarter conversion rate, so masked EBITDA and EPS
+       -- (Standard) can't be rebuilt from it.
+       ROUND(rev * margin * (0.42 + OPS.U('ni' || issuer_id || i) * 0.26), 1)::NUMBER(12,1) AS net_income_musd,
+       ROUND(rev * margin * (0.42 + OPS.U('ep' || issuer_id || i) * 0.26) / shares_m, 2)::NUMBER(12,2) AS eps,
        ROUND(rev * margin * 4 * leverage, 1)::NUMBER(12,1) AS net_debt_musd,
        ROUND(rev * margin * (1.02 + OPS.U('adj' || issuer_id || i) * 0.06), 1)::NUMBER(12,1) AS adj_ebitda_musd
 FROM b;

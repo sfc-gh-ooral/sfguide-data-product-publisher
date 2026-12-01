@@ -129,7 +129,7 @@ export default function UsagePage() {
     <>
       <PageHeader title="Usage and revenue"
         sub="Which subscribers use what, down to the column, and the signals that follow: upsell, churn risk, unused data and regional concentration."
-        powered={['Listing usage (simulated)', 'Secure Data Sharing', 'SQL views']}>
+        powered={['Listing usage (simulated)', 'SQL views']}>
         <SourceTag p={u?.provenance} />
       </PageHeader>
       <p className="text-xs muted -mt-3 mb-5 max-w-3xl">Usage is a simulated log shaped like the provider&apos;s listing access history, because the shares here have no consumer accounts. Fees are synthetic list prices used only to size the signals.</p>

@@ -760,7 +760,7 @@
   ],
   "provenance": {
    "source": "live",
-   "ms": 366
+   "ms": 3206
   }
  },
  "usage": {
@@ -1564,7 +1564,7 @@
   ],
   "provenance": {
    "source": "live",
-   "ms": 231
+   "ms": 1874
   }
  },
  "semantic": {
@@ -1613,7 +1613,7 @@
   ],
   "provenance": {
    "source": "live",
-   "ms": 174
+   "ms": 194
   }
  },
  "mask": {
@@ -1638,7 +1638,7 @@
        "NW0001",
        "2026-Q3",
        3689.7,
-       597.1,
+       576,
        null,
        null,
        null,
@@ -1648,7 +1648,7 @@
        "NW0002",
        "2026-Q3",
        4712.5,
-       396.7,
+       320.2,
        null,
        null,
        null,
@@ -1658,7 +1658,7 @@
        "NW0003",
        "2026-Q3",
        4805.5,
-       434.5,
+       356.7,
        null,
        null,
        null,
@@ -1668,7 +1668,7 @@
        "NW0004",
        "2026-Q3",
        987.2,
-       144.9,
+       162.1,
        null,
        null,
        null,
@@ -1678,7 +1678,7 @@
        "NW0005",
        "2026-Q3",
        1310.1,
-       176.9,
+       146.9,
        null,
        null,
        null,
@@ -1688,7 +1688,7 @@
        "NW0006",
        "2026-Q3",
        1063.5,
-       180.3,
+       195.4,
        null,
        null,
        null,
@@ -1715,9 +1715,9 @@
        "NW0001",
        "2026-Q3",
        3689.7,
-       597.1,
+       576,
        1085.7,
-       1.54,
+       1.73,
        7034.1,
        null
       ],
@@ -1725,9 +1725,9 @@
        "NW0002",
        "2026-Q3",
        4712.5,
-       396.7,
+       320.2,
        721.2,
-       7.09,
+       7.56,
        6077.6,
        null
       ],
@@ -1735,9 +1735,9 @@
        "NW0003",
        "2026-Q3",
        4805.5,
-       434.5,
+       356.7,
        790.1,
-       1.34,
+       1.63,
        1590.5,
        null
       ],
@@ -1745,9 +1745,9 @@
        "NW0004",
        "2026-Q3",
        987.2,
-       144.9,
+       162.1,
        263.5,
-       0.46,
+       0.45,
        1365.4,
        null
       ],
@@ -1755,9 +1755,9 @@
        "NW0005",
        "2026-Q3",
        1310.1,
-       176.9,
+       146.9,
        321.7,
-       0.38,
+       0.44,
        2530.3,
        null
       ],
@@ -1765,9 +1765,9 @@
        "NW0006",
        "2026-Q3",
        1063.5,
-       180.3,
+       195.4,
        327.8,
-       0.41,
+       0.47,
        3465.1,
        null
       ]
@@ -1792,9 +1792,9 @@
        "NW0001",
        "2026-Q3",
        3689.7,
-       597.1,
+       576,
        1085.7,
-       1.54,
+       1.73,
        7034.1,
        1112.7
       ],
@@ -1802,9 +1802,9 @@
        "NW0002",
        "2026-Q3",
        4712.5,
-       396.7,
+       320.2,
        721.2,
-       7.09,
+       7.56,
        6077.6,
        768.4
       ],
@@ -1812,9 +1812,9 @@
        "NW0003",
        "2026-Q3",
        4805.5,
-       434.5,
+       356.7,
        790.1,
-       1.34,
+       1.63,
        1590.5,
        837.7
       ],
@@ -1822,9 +1822,9 @@
        "NW0004",
        "2026-Q3",
        987.2,
-       144.9,
+       162.1,
        263.5,
-       0.46,
+       0.45,
        1365.4,
        269.6
       ],
@@ -1832,9 +1832,9 @@
        "NW0005",
        "2026-Q3",
        1310.1,
-       176.9,
+       146.9,
        321.7,
-       0.38,
+       0.44,
        2530.3,
        344.4
       ],
@@ -1842,9 +1842,9 @@
        "NW0006",
        "2026-Q3",
        1063.5,
-       180.3,
+       195.4,
        327.8,
-       0.41,
+       0.47,
        3465.1,
        351.7
       ]
@@ -1854,7 +1854,7 @@
    ],
    "provenance": {
     "source": "live",
-    "ms": 185
+    "ms": 1237
    }
   },
   "ESG_SCORES": {
@@ -2094,7 +2094,7 @@
    ],
    "provenance": {
     "source": "live",
-    "ms": 189
+    "ms": 275
    }
   },
   "DAILY_PRICES": {
@@ -2271,7 +2271,7 @@
    ],
    "provenance": {
     "source": "live",
-    "ms": 125
+    "ms": 233
    }
   },
   "CREDIT_EVENTS": {
@@ -2352,63 +2352,63 @@
    ],
    "provenance": {
     "source": "live",
-    "ms": 153
+    "ms": 204
    }
   }
  },
  "listing": {
   "Basic": {
    "tier": "Basic",
-   "title": "Northwind Issuer Intelligence - Basic",
-   "subtitle": "Reference data, daily prices, quarterly fundamentals and ESG scores for equity issuers (synthetic data)",
-   "description": "Northwind Issuer Intelligence Basic provides essential market data for equity analysis and portfolio management. This tier includes company reference data with sector and geographic classifications, 90 days of daily closing prices and volumes, quarterly revenue and net income figures, and overall ESG scores updated monthly. All data is synthetic and designed for testing, development, and proof-of-concept work.\n\nThe dataset covers issuers across multiple sectors, regions, and market capitalizations, enabling you to build analytics, screen opportunities, and perform relative valuations. With standardized identifiers linking reference data to prices, fundamentals, and ESG metrics, you can quickly join tables to analyze performance trends, identify sector patterns, or assess ESG characteristics alongside financial metrics in your Snowflake environment.",
+   "title": "Northwind Issuer Intelligence - Basic Tier",
+   "subtitle": "Synthetic reference data, daily prices, quarterly fundamentals and ESG scores for equity issuers",
+   "description": "Northwind Issuer Intelligence Basic tier provides foundational data for equity analysis and portfolio construction. This synthetic dataset combines company reference information with 90 days of daily pricing history, quarterly financial fundamentals, and monthly ESG scores. Coverage spans global equity issuers across eight sectors, organized by geography (North America, EMEA, APAC) and market capitalization bands (Large, Mid, Small). Daily prices include closing levels and trading volumes, while quarterly fundamentals feature revenue and net income metrics standardized in USD millions.\n\nThe dataset enables analysts to perform cross-sectional screening, track recent price performance, monitor fundamental trends, and incorporate sustainability metrics into investment decisions. All tables link via the Northwind issuer identifier, allowing seamless joins across reference data, pricing, fundamentals, and ESG dimensions. Ideal for research teams building starter universes, backtesting quantitative strategies on recent data, or integrating ESG considerations into existing workflows. This is synthetic data provided for evaluation and development purposes.",
    "sampleQuestions": [
-    "Which large-cap issuers in the technology sector have ESG scores above 75?",
-    "What was the total trading volume for North American issuers last week?",
-    "Which EMEA issuers reported revenue growth exceeding 10% quarter-over-quarter?",
-    "What is the average closing price change over the past 30 days by market cap band?"
+    "Which large-cap technology sector issuers in North America have ESG scores above 75?",
+    "What was the average daily trading volume for mid-cap EMEA issuers over the past 90 days?",
+    "Which issuers reported sequential revenue growth exceeding 10% in their most recent fiscal quarter?",
+    "Show me the closing price trend for all small-cap issuers in the energy sector during the last month"
    ],
    "model": "claude-sonnet-4-5",
-   "createdAt": "2026-12-01 03:57",
+   "createdAt": "2026-12-01 13:04",
    "provenance": {
     "source": "live",
-    "ms": 6883
+    "ms": 8122
    }
   },
   "Standard": {
    "tier": "Standard",
    "title": "Northwind Issuer Intelligence – Standard Tier",
-   "subtitle": "Two years of daily prices, quarterly fundamentals and monthly ESG scores for equity research and analysis",
-   "description": "Northwind Issuer Intelligence Standard Tier delivers comprehensive equity data across global markets, combining daily pricing, quarterly financial fundamentals, and monthly ESG pillar scores. This dataset provides two years of historical coverage for companies categorized by sector, region, market capitalization band, and country of incorporation. Analysts gain access to essential reference data including issuer identifiers, tickers, and legal names, alongside closing prices, trading volumes, and key financial metrics such as revenue, net income, EBITDA, earnings per share, and net debt—all standardized in USD millions for easy cross-border comparison.\n\nThe dataset also includes monthly ESG assessments with overall scores and individual pillar breakdowns for environmental, social, and governance performance. All data is synthetic and designed for testing, development, and demonstration purposes. Whether you're building screening models, conducting peer analysis, or integrating sustainability metrics into investment workflows, this Standard Tier offering provides the foundational data elements needed for equity research, portfolio construction, and risk assessment within Snowflake's secure data-sharing environment.",
+   "subtitle": "Two years of daily prices, quarterly fundamentals and ESG pillar scores for comprehensive equity analysis",
+   "description": "Northwind Issuer Intelligence Standard tier delivers a comprehensive dataset combining daily pricing, quarterly financial fundamentals, and ESG pillar scores across global equities. This synthetic dataset provides two years of historical coverage, enabling analysts to perform multi-dimensional analysis across price performance, financial health, and sustainability metrics. The dataset includes key identifiers, sector and regional classifications, and market cap segmentation to support flexible filtering and aggregation across your investment universe.\n\nDesigned for equity analysts, portfolio managers, and ESG specialists at asset managers and banks, this dataset streamlines quantitative research workflows by consolidating pricing, fundamentals, and ESG data in a single, query-ready format. Analyze revenue trends alongside stock performance, evaluate net debt positions by sector, or screen companies based on governance scores and earnings growth—all within your Snowflake environment. The standardized schema and consistent identifiers make it straightforward to join tables and build repeatable analytical models.",
    "sampleQuestions": [
-    "Which large-cap North American issuers in the technology sector had revenue growth exceeding 15% year-over-year in the most recent fiscal quarter?",
-    "What is the average governance score for mid-cap companies in EMEA, and how does it compare to their overall ESG scores?",
-    "Show me issuers with positive net income but negative EBITDA in the latest reported quarter, grouped by sector and market cap band",
-    "Which issuers had the highest trading volume on days when their closing price declined by more than 5% during the past six months?"
+    "Which technology sector companies in North America had positive net income growth and an ESG score above 70 in the most recent quarter?",
+    "What was the average daily trading volume by market cap band for European issuers over the past six months?",
+    "How did revenue and EBITDA margin trends correlate with environmental pillar scores for mid-cap companies in APAC during the last fiscal year?",
+    "Which large-cap issuers experienced the highest volatility in closing prices while maintaining governance scores above 80?"
    ],
    "model": "claude-sonnet-4-5",
-   "createdAt": "2026-12-01 03:58",
+   "createdAt": "2026-12-01 13:04",
    "provenance": {
     "source": "live",
-    "ms": 8197
+    "ms": 8153
    }
   },
   "Premium": {
    "tier": "Premium",
    "title": "Northwind Issuer Intelligence – Premium",
-   "subtitle": "Synthetic equity, fundamentals, ESG and credit data with VWAP, adjusted EBITDA and controversy monitoring",
-   "description": "Northwind Issuer Intelligence Premium delivers synthetic reference, pricing, fundamentals, ESG and credit event data for comprehensive issuer analysis. This tier includes daily closing prices and volume-weighted average prices, quarterly revenue and earnings with analyst-adjusted EBITDA, monthly ESG scores with carbon intensity metrics, and timely credit event flags with severity ratings. Coverage spans multiple sectors, geographies and market cap bands, enabling cross-asset workflows for portfolio managers, credit analysts and ESG specialists.\n\nAll data is synthetic and provided for analytical development, backtesting and training purposes. The Premium tier extends the core dataset with VWAP for transaction cost analysis, analyst-adjusted EBITDA for normalized valuation work, carbon intensity figures to support climate risk assessment, controversy flags for reputational screening, and structured credit event records to monitor issuer creditworthiness and rating changes over time.",
+   "subtitle": "Enhanced corporate data: VWAP pricing, adjusted EBITDA, ESG scores, carbon metrics and credit events",
+   "description": "Northwind Issuer Intelligence Premium delivers comprehensive corporate reference data, daily pricing with volume-weighted averages, quarterly fundamentals including analyst-adjusted EBITDA, and monthly ESG scores with carbon intensity metrics. Track credit events across downgrades, upgrades, outlook changes and covenant waivers with severity classifications. Coverage spans thousands of issuers across North America, EMEA and APAC, categorized by sector, market capitalization band and country of incorporation.\n\nThis dataset supports portfolio analysis, risk monitoring and ESG integration workflows. Combine pricing data with fundamental performance metrics to assess valuation trends, monitor credit event timelines alongside financial health indicators, or screen issuers by carbon intensity and controversy exposure. All data is synthetic and provided for development, testing and demonstration purposes within your Snowflake environment.",
    "sampleQuestions": [
-    "Which issuers in the Technology sector had a controversy flag in the most recent month and what were their governance scores?",
-    "Show me the quarterly revenue growth and adjusted EBITDA margin trends for Large-cap North American issuers over the past eight quarters.",
-    "What is the average carbon intensity by region and sector, and which issuers exceed twice the sector median?",
-    "Identify all High severity credit events in EMEA during the last twelve months and show the net debt position of those issuers in the quarter preceding each event."
+    "Which large-cap technology sector issuers in North America had controversy flags in the most recent month?",
+    "What is the average analyst-adjusted EBITDA margin by sector for the latest fiscal quarter?",
+    "Show me all high-severity credit events in EMEA during the past six months with the issuer's current market cap band",
+    "Which issuers have carbon intensity above 500 tonnes per million revenue and experienced a downgrade event this year?"
    ],
    "model": "claude-sonnet-4-5",
-   "createdAt": "2026-12-01 03:58",
+   "createdAt": "2026-12-01 13:04",
    "provenance": {
     "source": "live",
-    "ms": 8349
+    "ms": 7892
    }
   }
  },
@@ -2674,7 +2674,7 @@
    ],
    "provenance": {
     "source": "live",
-    "ms": 140
+    "ms": 579
    }
   },
   "C02": {
@@ -2938,7 +2938,7 @@
    ],
    "provenance": {
     "source": "live",
-    "ms": 165
+    "ms": 530
    }
   },
   "C03": {
@@ -3202,7 +3202,7 @@
    ],
    "provenance": {
     "source": "live",
-    "ms": 175
+    "ms": 442
    }
   },
   "C04": {
@@ -3466,7 +3466,7 @@
    ],
    "provenance": {
     "source": "live",
-    "ms": 206
+    "ms": 475
    }
   },
   "C05": {
@@ -3730,7 +3730,7 @@
    ],
    "provenance": {
     "source": "live",
-    "ms": 168
+    "ms": 482
    }
   },
   "C06": {
@@ -3994,7 +3994,7 @@
    ],
    "provenance": {
     "source": "live",
-    "ms": 164
+    "ms": 422
    }
   },
   "C07": {
@@ -4258,7 +4258,7 @@
    ],
    "provenance": {
     "source": "live",
-    "ms": 164
+    "ms": 425
    }
   },
   "C08": {
@@ -4522,7 +4522,7 @@
    ],
    "provenance": {
     "source": "live",
-    "ms": 149
+    "ms": 380
    }
   },
   "C09": {
@@ -4780,7 +4780,7 @@
    ],
    "provenance": {
     "source": "live",
-    "ms": 150
+    "ms": 419
    }
   },
   "C10": {
@@ -5044,7 +5044,7 @@
    ],
    "provenance": {
     "source": "live",
-    "ms": 149
+    "ms": 435
    }
   },
   "C11": {
@@ -5308,7 +5308,7 @@
    ],
    "provenance": {
     "source": "live",
-    "ms": 146
+    "ms": 430
    }
   },
   "C12": {
@@ -5572,199 +5572,142 @@
    ],
    "provenance": {
     "source": "live",
-    "ms": 137
+    "ms": 413
    }
   }
  },
  "ask": {
-  "Basic|Which five Energy issuers have the highest carbon intensity in the latest month?": {
-   "tier": "Basic",
-   "question": "Which five Energy issuers have the highest carbon intensity in the latest month?",
-   "text": "I can't rank Energy issuers by carbon intensity because the carbon intensity field came back empty for every one of them in the latest month (November 2026). That field isn't included in your subscription tier; it's a Premium-tier field. The Energy issuers returned for that month included Dolmera Energy (DOLM), Lumbrak Resources (LUMB), Rastelle Petroleum (RAST), Zelmora Renewables (ZELM) and Kestrava Gas (KEST), but in no particular order, since there were no values to sort by.",
-   "sql": "WITH __esg AS (\n  SELECT\n    as_of_month,\n    issuer_id,\n    carbon_intensity\n  FROM DATA_PRODUCT_DEMO.PRODUCT.ESG_SCORES\n), __co AS (\n  SELECT\n    issuer_id,\n    issuer_name,\n    sector,\n    ticker\n  FROM DATA_PRODUCT_DEMO.PRODUCT.COMPANY_REFERENCE\n)\nSELECT\n  c.issuer_name,\n  c.ticker,\n  e.as_of_month,\n  e.carbon_intensity\nFROM __esg AS e\nLEFT JOIN __co AS c\n  ON e.issuer_id = c.issuer_id\nWHERE\n  c.sector = 'Energy'\n  AND e.as_of_month = (\n    SELECT\n      MAX(as_of_month)\n    FROM __esg\n  )\nORDER BY\n  e.carbon_intensity DESC NULLS LAST\nLIMIT 5 /* Generated by Cortex */;",
-   "emptyColumns": [],
-   "provenance": {
-    "source": "live",
-    "ms": 13003
-   }
-  },
   "Standard|Which five Energy issuers have the highest carbon intensity in the latest month?": {
    "tier": "Standard",
    "question": "Which five Energy issuers have the highest carbon intensity in the latest month?",
-   "text": "I can't rank any of the five Energy issuers because carbon intensity came back empty (NULL) for all of them in the latest month (November 2026). Carbon intensity is a Premium-tier field, so it isn't included in your subscription tier. That means the issuers listed (Dolmera Energy, Lumbrak Resources, Rastelle Petroleum, Zelmora Renewables and Kestrava Gas) are in no particular order and aren't the five highest.",
-   "sql": "WITH __esg AS (\n  SELECT\n    as_of_month,\n    issuer_id,\n    carbon_intensity\n  FROM DATA_PRODUCT_DEMO.PRODUCT.ESG_SCORES\n), __co AS (\n  SELECT\n    issuer_id,\n    issuer_name,\n    sector,\n    ticker\n  FROM DATA_PRODUCT_DEMO.PRODUCT.COMPANY_REFERENCE\n)\nSELECT\n  c.issuer_name,\n  c.ticker,\n  e.as_of_month,\n  e.carbon_intensity\nFROM __esg AS e\nLEFT JOIN __co AS c\n  ON e.issuer_id = c.issuer_id\nWHERE\n  c.sector = 'Energy'\n  AND e.as_of_month = (\n    SELECT\n      MAX(as_of_month)\n    FROM __esg\n  )\nORDER BY\n  e.carbon_intensity DESC NULLS LAST\nLIMIT 5 /* Generated by Cortex */;",
-   "emptyColumns": [],
-   "provenance": {
-    "source": "live",
-    "ms": 13185
-   }
-  },
-  "Premium|Which five Energy issuers have the highest carbon intensity in the latest month?": {
-   "tier": "Premium",
-   "question": "Which five Energy issuers have the highest carbon intensity in the latest month?",
-   "text": "Dolmera Energy (DOLM) has the highest carbon intensity among Energy issuers for November 2026, at 456.4 tonnes CO2e per USD million of revenue. Next are Rastelle Petroleum (407.4), Zelmora Renewables (322.0), Lumbrak Resources (278.7) and Kestrava Gas (259.3). Zelmora Renewables is in the top five even though it has \"Renewables\" in its name.",
-   "sql": "WITH __esg AS (\n  SELECT\n    as_of_month,\n    issuer_id,\n    carbon_intensity\n  FROM DATA_PRODUCT_DEMO.PRODUCT.ESG_SCORES\n), __co AS (\n  SELECT\n    issuer_id,\n    issuer_name,\n    sector,\n    ticker\n  FROM DATA_PRODUCT_DEMO.PRODUCT.COMPANY_REFERENCE\n)\nSELECT\n  c.issuer_name,\n  c.ticker,\n  e.as_of_month,\n  e.carbon_intensity\nFROM __esg AS e\nLEFT JOIN __co AS c\n  ON e.issuer_id = c.issuer_id\nWHERE\n  c.sector = 'Energy'\n  AND e.as_of_month = (\n    SELECT\n      MAX(as_of_month)\n    FROM __esg\n  )\nORDER BY\n  e.carbon_intensity DESC NULLS LAST\nLIMIT 5 /* Generated by Cortex */;",
+   "text": "I can't rank the Energy issuers by carbon intensity because none of the 5 rows for November 2026 (the latest month) has a value. Carbon intensity is a Premium-tier field, and it's not included in your subscription tier, so it comes back empty. The Energy issuers in that month are Dolmera Energy (DOLM), Lumbrak Resources (LUMB), Rastelle Petroleum (RAST), Zelmora Renewables (ZELM) and Kestrava Gas (KEST), but this list isn't a carbon-intensity ranking.",
+   "sql": "WITH __esg AS (\n  SELECT\n    as_of_month,\n    issuer_id,\n    carbon_intensity,\n    esg_score\n  FROM DATA_PRODUCT_DEMO.PRODUCT.ESG_SCORES\n), __co AS (\n  SELECT\n    issuer_id,\n    issuer_name,\n    sector,\n    ticker\n  FROM DATA_PRODUCT_DEMO.PRODUCT.COMPANY_REFERENCE\n)\nSELECT\n  c.issuer_name,\n  c.ticker,\n  e.as_of_month,\n  e.carbon_intensity,\n  e.esg_score\nFROM __esg AS e\nLEFT JOIN __co AS c\n  ON e.issuer_id = c.issuer_id\nWHERE\n  c.sector = 'Energy'\n  AND e.as_of_month = (\n    SELECT\n      MAX(as_of_month)\n    FROM __esg\n  )\nORDER BY\n  e.carbon_intensity DESC NULLS LAST\nLIMIT 5 /* Generated by Cortex */;",
    "table": {
     "columns": [
      "ISSUER_NAME",
      "TICKER",
      "AS_OF_MONTH",
-     "CARBON_INTENSITY"
+     "CARBON_INTENSITY",
+     "ESG_SCORE"
     ],
     "rows": [
      [
       "Dolmera Energy",
       "DOLM",
       "2026-11-01",
-      456.4
-     ],
-     [
-      "Rastelle Petroleum",
-      "RAST",
-      "2026-11-01",
-      407.4
-     ],
-     [
-      "Zelmora Renewables",
-      "ZELM",
-      "2026-11-01",
-      322
+      null,
+      61.1
      ],
      [
       "Lumbrak Resources",
       "LUMB",
       "2026-11-01",
-      278.7
+      null,
+      40.5
+     ],
+     [
+      "Rastelle Petroleum",
+      "RAST",
+      "2026-11-01",
+      null,
+      46
+     ],
+     [
+      "Zelmora Renewables",
+      "ZELM",
+      "2026-11-01",
+      null,
+      64.7
      ],
      [
       "Kestrava Gas",
       "KEST",
       "2026-11-01",
-      259.3
+      null,
+      59.6
      ]
     ]
    },
-   "emptyColumns": [],
+   "emptyColumns": [
+    "CARBON_INTENSITY"
+   ],
    "provenance": {
     "source": "live",
-    "ms": 14095
+    "ms": 15779
    }
   },
-  "Basic|What was total revenue by sector in 2026-Q3?": {
+  "Basic|Which five Energy issuers have the highest carbon intensity in the latest month?": {
    "tier": "Basic",
-   "question": "What was total revenue by sector in 2026-Q3?",
-   "text": "In 2026-Q3, Health Care had the most revenue at about $19,267M, just ahead of Financials ($18,883M) and Technology ($18,029M). Utilities had the least at $9,236M, and all eight sectors together brought in about $113,406M. All figures are in millions of US dollars.",
-   "sql": "WITH __fq AS (\n  SELECT\n    fiscal_quarter,\n    issuer_id,\n    revenue_musd\n  FROM DATA_PRODUCT_DEMO.PRODUCT.FUNDAMENTALS_QUARTERLY\n), __co AS (\n  SELECT\n    issuer_id,\n    sector\n  FROM DATA_PRODUCT_DEMO.PRODUCT.COMPANY_REFERENCE\n)\nSELECT\n  co.sector,\n  SUM(fq.revenue_musd) AS total_revenue_musd\nFROM __fq AS fq\nLEFT JOIN __co AS co\n  ON fq.issuer_id = co.issuer_id\nWHERE\n  fq.fiscal_quarter = '2026-Q3'\nGROUP BY\n  co.sector\nORDER BY\n  total_revenue_musd DESC NULLS LAST /* Generated by Cortex */;",
-   "table": {
-    "columns": [
-     "SECTOR",
-     "TOTAL_REVENUE_MUSD"
-    ],
-    "rows": [
-     [
-      "Health Care",
-      19266.9
-     ],
-     [
-      "Financials",
-      18883.4
-     ],
-     [
-      "Technology",
-      18028.9
-     ],
-     [
-      "Energy",
-      14932.1
-     ],
-     [
-      "Materials",
-      12045.1
-     ],
-     [
-      "Industrials",
-      11529
-     ],
-     [
-      "Consumer",
-      9484.7
-     ],
-     [
-      "Utilities",
-      9235.6
-     ]
-    ]
-   },
+   "question": "Which five Energy issuers have the highest carbon intensity in the latest month?",
+   "text": "I can't rank Energy issuers by carbon intensity because the value is empty (NULL) for every one of them in the latest month (November 2026). Carbon intensity isn't included in your subscriber tier; it's a Premium-tier field. The query did return Energy issuers for that month, including Dolmera Energy (DOLM), Lumbrak Resources (LUMB), Rastelle Petroleum (RAST), Zelmora Renewables (ZELM) and Kestrava Gas (KEST), but with no carbon values their order means nothing, so they aren't the top five.",
+   "sql": "WITH __esg AS (\n  SELECT\n    as_of_month,\n    issuer_id,\n    carbon_intensity\n  FROM DATA_PRODUCT_DEMO.PRODUCT.ESG_SCORES\n), __co AS (\n  SELECT\n    issuer_id,\n    issuer_name,\n    sector,\n    ticker\n  FROM DATA_PRODUCT_DEMO.PRODUCT.COMPANY_REFERENCE\n)\nSELECT\n  c.issuer_name,\n  c.ticker,\n  e.as_of_month,\n  e.carbon_intensity\nFROM __esg AS e\nJOIN __co AS c\n  ON e.issuer_id = c.issuer_id\nWHERE\n  c.sector = 'Energy'\n  AND e.as_of_month = (\n    SELECT\n      MAX(as_of_month)\n    FROM __esg\n  )\nORDER BY\n  e.carbon_intensity DESC NULLS LAST\nLIMIT 5 /* Generated by Cortex */;",
    "emptyColumns": [],
    "provenance": {
     "source": "live",
-    "ms": 11412
+    "ms": 16539
    }
   },
-  "Standard|What was total revenue by sector in 2026-Q3?": {
-   "tier": "Standard",
-   "question": "What was total revenue by sector in 2026-Q3?",
-   "text": "In 2026-Q3, Health Care had the most revenue at $19,266.9M (5 issuers), just ahead of Financials at $18,883.4M and Technology at $18,029M (about $18,028.9M). Utilities had the least at $9,235.6M, and all eight sectors added up to about $113.4B.",
-   "sql": "WITH __fq AS (\n  SELECT\n    fiscal_quarter,\n    issuer_id,\n    revenue_musd\n  FROM DATA_PRODUCT_DEMO.PRODUCT.FUNDAMENTALS_QUARTERLY\n), __co AS (\n  SELECT\n    issuer_id,\n    sector\n  FROM DATA_PRODUCT_DEMO.PRODUCT.COMPANY_REFERENCE\n)\nSELECT\n  c.sector,\n  SUM(f.revenue_musd) AS total_revenue_musd,\n  COUNT(DISTINCT f.issuer_id) AS issuers\nFROM __fq AS f\nLEFT JOIN __co AS c\n  ON f.issuer_id = c.issuer_id\nWHERE\n  f.fiscal_quarter = '2026-Q3'\nGROUP BY\n  c.sector\nORDER BY\n  total_revenue_musd DESC NULLS LAST /* Generated by Cortex */;",
+  "Premium|Which five Energy issuers have the highest carbon intensity in the latest month?": {
+   "tier": "Premium",
+   "question": "Which five Energy issuers have the highest carbon intensity in the latest month?",
+   "text": "In November 2026, the latest month in the data, Dolmera Energy (DOLM) had the highest carbon intensity of any Energy issuer at 456.4 tonnes CO2e per USD million of revenue. Next came Rastelle Petroleum (407.4), Zelmora Renewables (322.0), Lumbrak Resources (278.7) and Kestrava Gas (259.3).",
+   "sql": "WITH __esg AS (\n  SELECT\n    as_of_month,\n    issuer_id,\n    carbon_intensity,\n    esg_score\n  FROM DATA_PRODUCT_DEMO.PRODUCT.ESG_SCORES\n), __co AS (\n  SELECT\n    issuer_id,\n    issuer_name,\n    sector,\n    ticker\n  FROM DATA_PRODUCT_DEMO.PRODUCT.COMPANY_REFERENCE\n)\nSELECT\n  c.issuer_name,\n  c.ticker,\n  e.as_of_month,\n  e.carbon_intensity,\n  e.esg_score\nFROM __esg AS e\nLEFT JOIN __co AS c\n  ON e.issuer_id = c.issuer_id\nWHERE\n  c.sector = 'Energy'\n  AND e.as_of_month = (\n    SELECT\n      MAX(as_of_month)\n    FROM __esg\n  )\nORDER BY\n  e.carbon_intensity DESC NULLS LAST\nLIMIT 5 /* Generated by Cortex */;",
    "table": {
     "columns": [
-     "SECTOR",
-     "TOTAL_REVENUE_MUSD",
-     "ISSUERS"
+     "ISSUER_NAME",
+     "TICKER",
+     "AS_OF_MONTH",
+     "CARBON_INTENSITY",
+     "ESG_SCORE"
     ],
     "rows": [
      [
-      "Health Care",
-      19266.9,
-      5
+      "Dolmera Energy",
+      "DOLM",
+      "2026-11-01",
+      456.4,
+      61.1
      ],
      [
-      "Financials",
-      18883.4,
-      7
+      "Rastelle Petroleum",
+      "RAST",
+      "2026-11-01",
+      407.4,
+      46
      ],
      [
-      "Technology",
-      18028.9,
-      7
+      "Zelmora Renewables",
+      "ZELM",
+      "2026-11-01",
+      322,
+      64.7
      ],
      [
-      "Energy",
-      14932.1,
-      5
+      "Lumbrak Resources",
+      "LUMB",
+      "2026-11-01",
+      278.7,
+      40.5
      ],
      [
-      "Materials",
-      12045.1,
-      4
-     ],
-     [
-      "Industrials",
-      11529,
-      5
-     ],
-     [
-      "Consumer",
-      9484.7,
-      4
-     ],
-     [
-      "Utilities",
-      9235.6,
-      3
+      "Kestrava Gas",
+      "KEST",
+      "2026-11-01",
+      259.3,
+      59.6
      ]
     ]
    },
    "emptyColumns": [],
    "provenance": {
     "source": "live",
-    "ms": 11764
+    "ms": 16633
    }
   },
   "Premium|What was total revenue by sector in 2026-Q3?": {
    "tier": "Premium",
    "question": "What was total revenue by sector in 2026-Q3?",
-   "text": "Health Care had the most revenue in 2026-Q3 at $19,266.9M, followed by Financials at $18,883.4M and Technology at $18,028.9M. Utilities had the least at $9,235.6M. All eight sectors together brought in about $113,405.7M.",
+   "text": "In 2026-Q3, Health Care had the most revenue at $19,266.9M, just ahead of Financials at $18,883.4M and Technology at $18,028.9M. Utilities had the least at $9,235.6M. All eight sectors together brought in about $113,405.7M.",
    "sql": "WITH __fq AS (\n  SELECT\n    fiscal_quarter,\n    issuer_id,\n    revenue_musd\n  FROM DATA_PRODUCT_DEMO.PRODUCT.FUNDAMENTALS_QUARTERLY\n), __co AS (\n  SELECT\n    issuer_id,\n    sector\n  FROM DATA_PRODUCT_DEMO.PRODUCT.COMPANY_REFERENCE\n)\nSELECT\n  c.sector,\n  SUM(f.revenue_musd) AS total_revenue_musd\nFROM __fq AS f\nLEFT JOIN __co AS c\n  ON f.issuer_id = c.issuer_id\nWHERE\n  f.fiscal_quarter = '2026-Q3'\nGROUP BY\n  c.sector\nORDER BY\n  total_revenue_musd DESC NULLS LAST /* Generated by Cortex */;",
    "table": {
     "columns": [
@@ -5809,69 +5752,126 @@
    "emptyColumns": [],
    "provenance": {
     "source": "live",
-    "ms": 15438
+    "ms": 12579
    }
   },
-  "Standard|Which five issuers had the highest reported EBITDA in 2026-Q3?": {
-   "tier": "Standard",
-   "question": "Which five issuers had the highest reported EBITDA in 2026-Q3?",
-   "text": "Jalvorn Shipping (JALV) reported the highest EBITDA in 2026-Q3 at $2,097.3M. Next were Gorvista Power ($1,530.2M), Lumbrak Resources ($1,286.8M), Zelmora Renewables ($1,210.6M) and Arvelt Systems ($1,085.7M). These are reported EBITDA figures, not analyst-adjusted ones.",
-   "sql": "WITH __fq AS (\n  SELECT\n    fiscal_quarter,\n    issuer_id,\n    ebitda_musd\n  FROM DATA_PRODUCT_DEMO.PRODUCT.FUNDAMENTALS_QUARTERLY\n), __co AS (\n  SELECT\n    issuer_id,\n    issuer_name,\n    ticker\n  FROM DATA_PRODUCT_DEMO.PRODUCT.COMPANY_REFERENCE\n)\nSELECT\n  c.issuer_name,\n  c.ticker,\n  f.ebitda_musd\nFROM __fq AS f\nLEFT JOIN __co AS c\n  ON f.issuer_id = c.issuer_id\nWHERE\n  f.fiscal_quarter = '2026-Q3'\nORDER BY\n  f.ebitda_musd DESC NULLS LAST\nLIMIT 5 /* Generated by Cortex */;",
+  "Basic|What was total revenue by sector in 2026-Q3?": {
+   "tier": "Basic",
+   "question": "What was total revenue by sector in 2026-Q3?",
+   "text": "In 2026-Q3, total revenue across all eight sectors was about $113.4 billion ($113,405.7M). Health Care was highest at $19,266.9M, just ahead of Financials ($18,883.4M) and Technology ($18,028.9M). Utilities was lowest at $9,235.6M.",
+   "sql": "WITH __fq AS (\n  SELECT\n    fiscal_quarter,\n    issuer_id,\n    revenue_musd\n  FROM DATA_PRODUCT_DEMO.PRODUCT.FUNDAMENTALS_QUARTERLY\n), __co AS (\n  SELECT\n    issuer_id,\n    sector\n  FROM DATA_PRODUCT_DEMO.PRODUCT.COMPANY_REFERENCE\n)\nSELECT\n  c.sector,\n  SUM(f.revenue_musd) AS total_revenue_musd\nFROM __fq AS f\nLEFT JOIN __co AS c\n  ON f.issuer_id = c.issuer_id\nWHERE\n  f.fiscal_quarter = '2026-Q3'\nGROUP BY\n  c.sector\nORDER BY\n  total_revenue_musd DESC NULLS LAST /* Generated by Cortex */;",
    "table": {
     "columns": [
-     "ISSUER_NAME",
-     "TICKER",
-     "EBITDA_MUSD"
+     "SECTOR",
+     "TOTAL_REVENUE_MUSD"
     ],
     "rows": [
      [
-      "Jalvorn Shipping",
-      "JALV",
-      2097.3
+      "Health Care",
+      19266.9
      ],
      [
-      "Gorvista Power",
-      "GORV",
-      1530.2
+      "Financials",
+      18883.4
      ],
      [
-      "Lumbrak Resources",
-      "LUMB",
-      1286.8
+      "Technology",
+      18028.9
      ],
      [
-      "Zelmora Renewables",
-      "ZELM",
-      1210.6
+      "Energy",
+      14932.1
      ],
      [
-      "Arvelt Systems",
-      "ARVE",
-      1085.7
+      "Materials",
+      12045.1
+     ],
+     [
+      "Industrials",
+      11529
+     ],
+     [
+      "Consumer",
+      9484.7
+     ],
+     [
+      "Utilities",
+      9235.6
      ]
     ]
    },
    "emptyColumns": [],
    "provenance": {
     "source": "live",
-    "ms": 12084
+    "ms": 13079
+   }
+  },
+  "Standard|What was total revenue by sector in 2026-Q3?": {
+   "tier": "Standard",
+   "question": "What was total revenue by sector in 2026-Q3?",
+   "text": "Total revenue across all sectors in 2026-Q3 was about **$113.4 billion** (USD 113,405.7M). Health Care was highest at $19.27B, with Financials ($18.88B) and Technology ($18.03B) close behind. Utilities was lowest at $9.24B, just under Consumer at $9.48B.",
+   "sql": "WITH __fq AS (\n  SELECT\n    fiscal_quarter,\n    issuer_id,\n    revenue_musd\n  FROM DATA_PRODUCT_DEMO.PRODUCT.FUNDAMENTALS_QUARTERLY\n), __co AS (\n  SELECT\n    issuer_id,\n    sector\n  FROM DATA_PRODUCT_DEMO.PRODUCT.COMPANY_REFERENCE\n)\nSELECT\n  co.sector,\n  SUM(fq.revenue_musd) AS total_revenue_musd\nFROM __fq AS fq\nLEFT JOIN __co AS co\n  ON fq.issuer_id = co.issuer_id\nWHERE\n  fq.fiscal_quarter = '2026-Q3'\nGROUP BY\n  co.sector\nORDER BY\n  total_revenue_musd DESC NULLS LAST /* Generated by Cortex */;",
+   "table": {
+    "columns": [
+     "SECTOR",
+     "TOTAL_REVENUE_MUSD"
+    ],
+    "rows": [
+     [
+      "Health Care",
+      19266.9
+     ],
+     [
+      "Financials",
+      18883.4
+     ],
+     [
+      "Technology",
+      18028.9
+     ],
+     [
+      "Energy",
+      14932.1
+     ],
+     [
+      "Materials",
+      12045.1
+     ],
+     [
+      "Industrials",
+      11529
+     ],
+     [
+      "Consumer",
+      9484.7
+     ],
+     [
+      "Utilities",
+      9235.6
+     ]
+    ]
+   },
+   "emptyColumns": [],
+   "provenance": {
+    "source": "live",
+    "ms": 14799
    }
   },
   "Basic|Which five issuers had the highest reported EBITDA in 2026-Q3?": {
    "tier": "Basic",
    "question": "Which five issuers had the highest reported EBITDA in 2026-Q3?",
-   "text": "I can't name the top five issuers by reported EBITDA for 2026-Q3. The reported EBITDA value is empty for every issuer that quarter, because that field isn't included in your subscriber tier (it needs the Standard tier or above). The five names the query returned (Arvelt Systems, Brisvane Bancorp, Corvanti Therapeutics, Dolmera Energy, Estrivo Industrial) aren't a real ranking, since none of them has an EBITDA value to compare; I can rank issuers by 2026-Q3 revenue or net income instead, which your tier does include.",
+   "text": "I can't name the top five issuers for 2026-Q3 because the data has no reported EBITDA values to rank. The field came back empty (NULL) for every issuer, which means reported EBITDA isn't included in your subscription tier. The five issuers the query returned (Arvelt Systems, Brisvane Bancorp, Corvanti Therapeutics, Dolmera Energy and Estrivo Industrial) are just the first rows listed, not a ranking.",
    "sql": "WITH __fq AS (\n  SELECT\n    fiscal_quarter,\n    issuer_id,\n    ebitda_musd\n  FROM DATA_PRODUCT_DEMO.PRODUCT.FUNDAMENTALS_QUARTERLY\n), __co AS (\n  SELECT\n    issuer_id,\n    issuer_name,\n    ticker\n  FROM DATA_PRODUCT_DEMO.PRODUCT.COMPANY_REFERENCE\n)\nSELECT\n  c.issuer_name,\n  c.ticker,\n  f.ebitda_musd\nFROM __fq AS f\nLEFT JOIN __co AS c\n  ON f.issuer_id = c.issuer_id\nWHERE\n  f.fiscal_quarter = '2026-Q3'\nORDER BY\n  f.ebitda_musd DESC NULLS LAST\nLIMIT 5 /* Generated by Cortex */;",
    "emptyColumns": [],
    "provenance": {
     "source": "live",
-    "ms": 13670
+    "ms": 11789
    }
   },
-  "Premium|Which five issuers had the highest reported EBITDA in 2026-Q3?": {
-   "tier": "Premium",
+  "Standard|Which five issuers had the highest reported EBITDA in 2026-Q3?": {
+   "tier": "Standard",
    "question": "Which five issuers had the highest reported EBITDA in 2026-Q3?",
-   "text": "Jalvorn Shipping (JALV) reported the highest EBITDA in 2026-Q3, at $2,097.3M. The rest of the top five were Gorvista Power ($1,530.2M), Lumbrak Resources ($1,286.8M), Zelmora Renewables ($1,210.6M) and Arvelt Systems ($1,085.7M). These are reported EBITDA figures, not analyst-adjusted ones.",
+   "text": "Jalvorn Shipping (JALV) reported the highest EBITDA in 2026-Q3 at $2,097.3M. Next were Gorvista Power at $1,530.2M, Lumbrak Resources at $1,286.8M, Zelmora Renewables at $1,210.6M and Arvelt Systems at $1,085.7M.",
    "sql": "WITH __fq AS (\n  SELECT\n    fiscal_quarter,\n    issuer_id,\n    ebitda_musd\n  FROM DATA_PRODUCT_DEMO.PRODUCT.FUNDAMENTALS_QUARTERLY\n), __co AS (\n  SELECT\n    issuer_id,\n    issuer_name,\n    ticker\n  FROM DATA_PRODUCT_DEMO.PRODUCT.COMPANY_REFERENCE\n)\nSELECT\n  c.issuer_name,\n  c.ticker,\n  f.ebitda_musd\nFROM __fq AS f\nLEFT JOIN __co AS c\n  ON f.issuer_id = c.issuer_id\nWHERE\n  f.fiscal_quarter = '2026-Q3'\nORDER BY\n  f.ebitda_musd DESC NULLS LAST\nLIMIT 5 /* Generated by Cortex */;",
    "table": {
     "columns": [
@@ -5910,13 +5910,58 @@
    "emptyColumns": [],
    "provenance": {
     "source": "live",
-    "ms": 16729
+    "ms": 13679
    }
   },
-  "Basic|Which EMEA issuers have the lowest environmental pillar score in the latest month?": {
-   "tier": "Basic",
+  "Premium|Which five issuers had the highest reported EBITDA in 2026-Q3?": {
+   "tier": "Premium",
+   "question": "Which five issuers had the highest reported EBITDA in 2026-Q3?",
+   "text": "Jalvorn Shipping (JALV) reported the highest EBITDA in 2026-Q3 at $2,097.3M. Next came Gorvista Power ($1,530.2M), Lumbrak Resources ($1,286.8M), Zelmora Renewables ($1,210.6M) and Arvelt Systems ($1,085.7M). These are reported EBITDA figures, not analyst-adjusted ones.",
+   "sql": "WITH __fq AS (\n  SELECT\n    fiscal_quarter,\n    issuer_id,\n    ebitda_musd\n  FROM DATA_PRODUCT_DEMO.PRODUCT.FUNDAMENTALS_QUARTERLY\n), __co AS (\n  SELECT\n    issuer_id,\n    issuer_name,\n    ticker\n  FROM DATA_PRODUCT_DEMO.PRODUCT.COMPANY_REFERENCE\n)\nSELECT\n  c.issuer_name,\n  c.ticker,\n  f.ebitda_musd\nFROM __fq AS f\nLEFT JOIN __co AS c\n  ON f.issuer_id = c.issuer_id\nWHERE\n  f.fiscal_quarter = '2026-Q3'\nORDER BY\n  f.ebitda_musd DESC NULLS LAST\nLIMIT 5 /* Generated by Cortex */;",
+   "table": {
+    "columns": [
+     "ISSUER_NAME",
+     "TICKER",
+     "EBITDA_MUSD"
+    ],
+    "rows": [
+     [
+      "Jalvorn Shipping",
+      "JALV",
+      2097.3
+     ],
+     [
+      "Gorvista Power",
+      "GORV",
+      1530.2
+     ],
+     [
+      "Lumbrak Resources",
+      "LUMB",
+      1286.8
+     ],
+     [
+      "Zelmora Renewables",
+      "ZELM",
+      1210.6
+     ],
+     [
+      "Arvelt Systems",
+      "ARVE",
+      1085.7
+     ]
+    ]
+   },
+   "emptyColumns": [],
+   "provenance": {
+    "source": "live",
+    "ms": 13787
+   }
+  },
+  "Premium|Which EMEA issuers have the lowest environmental pillar score in the latest month?": {
+   "tier": "Premium",
    "question": "Which EMEA issuers have the lowest environmental pillar score in the latest month?",
-   "text": "I can't rank EMEA issuers by environmental pillar score: all 10 returned for the latest month (November 2026) have no value for it. That column isn't included in your subscriber tier. It's only available on the Standard tier and above.\n\n\n\n\nIf it helps, I can rank EMEA issuers by their overall ESG score instead.",
+   "text": "In November 2026 (the latest month), Oskerra Software (OSKE, GB) had the lowest environmental pillar score among EMEA issuers, at 33.0. Pelvanto Bank (PELV, DE) came next at 42.9, then Rastelle Petroleum (RAST, GB) at 44.7. The table lists the 10 EMEA issuers with the lowest scores, ending with Tolmira Foods at 71.7.",
    "sql": "WITH __esg AS (\n  SELECT\n    as_of_month,\n    issuer_id,\n    env_score\n  FROM DATA_PRODUCT_DEMO.PRODUCT.ESG_SCORES\n), __co AS (\n  SELECT\n    country,\n    issuer_id,\n    issuer_name,\n    region,\n    ticker\n  FROM DATA_PRODUCT_DEMO.PRODUCT.COMPANY_REFERENCE\n)\nSELECT\n  c.issuer_name,\n  c.ticker,\n  c.country,\n  e.as_of_month,\n  e.env_score\nFROM __esg AS e\nLEFT JOIN __co AS c\n  ON e.issuer_id = c.issuer_id\nWHERE\n  c.region = 'EMEA'\n  AND e.as_of_month = (\n    SELECT\n      MAX(as_of_month)\n    FROM __esg\n  )\nORDER BY\n  e.env_score ASC\nLIMIT 10 /* Generated by Cortex */;",
    "table": {
     "columns": [
@@ -5932,12 +5977,107 @@
       "OSKE",
       "GB",
       "2026-11-01",
+      33
+     ],
+     [
+      "Pelvanto Bank",
+      "PELV",
+      "DE",
+      "2026-11-01",
+      42.9
+     ],
+     [
+      "Rastelle Petroleum",
+      "RAST",
+      "GB",
+      "2026-11-01",
+      44.7
+     ],
+     [
+      "Quorvik Pharma",
+      "QUOR",
+      "NL",
+      "2026-11-01",
+      48.7
+     ],
+     [
+      "Wendrix Digital",
+      "WEND",
+      "NL",
+      "2026-11-01",
+      52
+     ],
+     [
+      "Zelmora Renewables",
+      "ZELM",
+      "DE",
+      "2026-11-01",
+      55.7
+     ],
+     [
+      "Xalvero Assurance",
+      "XALV",
+      "FR",
+      "2026-11-01",
+      58.1
+     ],
+     [
+      "Ulvenor Utilities",
+      "ULVE",
+      "FR",
+      "2026-11-01",
+      58.3
+     ],
+     [
+      "Varkesh Chemicals",
+      "VARK",
+      "DE",
+      "2026-11-01",
+      69
+     ],
+     [
+      "Tolmira Foods",
+      "TOLM",
+      "FR",
+      "2026-11-01",
+      71.7
+     ]
+    ]
+   },
+   "emptyColumns": [],
+   "provenance": {
+    "source": "live",
+    "ms": 15480
+   }
+  },
+  "Basic|Which EMEA issuers have the lowest environmental pillar score in the latest month?": {
+   "tier": "Basic",
+   "question": "Which EMEA issuers have the lowest environmental pillar score in the latest month?",
+   "text": "I can't rank EMEA issuers by environmental pillar score: the field came back empty for all 10 issuers returned for the latest month (November 2026). The environmental pillar score is not included in your subscription tier. The data product lists it as a Standard tier and above field.\n\nThe 10 issuers in the table below have November 2026 ESG records, but their environmental scores are blank. If you want a ranking you can use now, I can rank EMEA issuers by overall ESG score instead.",
+   "sql": "WITH __esg AS (\n  SELECT\n    as_of_month,\n    issuer_id,\n    env_score\n  FROM DATA_PRODUCT_DEMO.PRODUCT.ESG_SCORES\n), __co AS (\n  SELECT\n    country,\n    issuer_id,\n    issuer_name,\n    region,\n    sector,\n    ticker\n  FROM DATA_PRODUCT_DEMO.PRODUCT.COMPANY_REFERENCE\n)\nSELECT\n  c.issuer_name,\n  c.ticker,\n  c.country,\n  c.sector,\n  e.as_of_month,\n  e.env_score\nFROM __esg AS e\nLEFT JOIN __co AS c\n  ON e.issuer_id = c.issuer_id\nWHERE\n  c.region = 'EMEA'\n  AND e.as_of_month = (\n    SELECT\n      MAX(as_of_month)\n    FROM __esg\n  )\nORDER BY\n  e.env_score ASC\nLIMIT 10 /* Generated by Cortex */;",
+   "table": {
+    "columns": [
+     "ISSUER_NAME",
+     "TICKER",
+     "COUNTRY",
+     "SECTOR",
+     "AS_OF_MONTH",
+     "ENV_SCORE"
+    ],
+    "rows": [
+     [
+      "Oskerra Software",
+      "OSKE",
+      "GB",
+      "Technology",
+      "2026-11-01",
       null
      ],
      [
       "Pelvanto Bank",
       "PELV",
       "DE",
+      "Financials",
       "2026-11-01",
       null
      ],
@@ -5945,6 +6085,7 @@
       "Quorvik Pharma",
       "QUOR",
       "NL",
+      "Health Care",
       "2026-11-01",
       null
      ],
@@ -5952,6 +6093,7 @@
       "Rastelle Petroleum",
       "RAST",
       "GB",
+      "Energy",
       "2026-11-01",
       null
      ],
@@ -5959,6 +6101,7 @@
       "Selvarn Engineering",
       "SELV",
       "DE",
+      "Industrials",
       "2026-11-01",
       null
      ],
@@ -5966,6 +6109,7 @@
       "Tolmira Foods",
       "TOLM",
       "FR",
+      "Consumer",
       "2026-11-01",
       null
      ],
@@ -5973,6 +6117,7 @@
       "Ulvenor Utilities",
       "ULVE",
       "FR",
+      "Utilities",
       "2026-11-01",
       null
      ],
@@ -5980,6 +6125,7 @@
       "Varkesh Chemicals",
       "VARK",
       "DE",
+      "Materials",
       "2026-11-01",
       null
      ],
@@ -5987,6 +6133,7 @@
       "Wendrix Digital",
       "WEND",
       "NL",
+      "Technology",
       "2026-11-01",
       null
      ],
@@ -5994,6 +6141,7 @@
       "Xalvero Assurance",
       "XALV",
       "FR",
+      "Financials",
       "2026-11-01",
       null
      ]
@@ -6004,106 +6152,14 @@
    ],
    "provenance": {
     "source": "live",
-    "ms": 13643
-   }
-  },
-  "Premium|Which EMEA issuers have the lowest environmental pillar score in the latest month?": {
-   "tier": "Premium",
-   "question": "Which EMEA issuers have the lowest environmental pillar score in the latest month?",
-   "text": "In November 2026, the latest month, Oskerra Software (OSKE, GB) has the lowest environmental pillar score of any EMEA issuer, at 33.0. Pelvanto Bank (PELV, DE) is next at 42.9, followed by Rastelle Petroleum (RAST, GB) at 44.7. The table lists the 10 lowest EMEA issuers.",
-   "sql": "WITH __esg AS (\n  SELECT\n    as_of_month,\n    issuer_id,\n    env_score\n  FROM DATA_PRODUCT_DEMO.PRODUCT.ESG_SCORES\n), __co AS (\n  SELECT\n    country,\n    issuer_id,\n    issuer_name,\n    region,\n    ticker\n  FROM DATA_PRODUCT_DEMO.PRODUCT.COMPANY_REFERENCE\n)\nSELECT\n  c.issuer_name,\n  c.ticker,\n  c.country,\n  e.as_of_month,\n  e.env_score\nFROM __esg AS e\nJOIN __co AS c\n  ON e.issuer_id = c.issuer_id\nWHERE\n  c.region = 'EMEA'\n  AND e.as_of_month = (\n    SELECT\n      MAX(as_of_month)\n    FROM __esg\n  )\nORDER BY\n  e.env_score ASC\nLIMIT 10 /* Generated by Cortex */;",
-   "table": {
-    "columns": [
-     "ISSUER_NAME",
-     "TICKER",
-     "COUNTRY",
-     "AS_OF_MONTH",
-     "ENV_SCORE"
-    ],
-    "rows": [
-     [
-      "Oskerra Software",
-      "OSKE",
-      "GB",
-      "2026-11-01",
-      33
-     ],
-     [
-      "Pelvanto Bank",
-      "PELV",
-      "DE",
-      "2026-11-01",
-      42.9
-     ],
-     [
-      "Rastelle Petroleum",
-      "RAST",
-      "GB",
-      "2026-11-01",
-      44.7
-     ],
-     [
-      "Quorvik Pharma",
-      "QUOR",
-      "NL",
-      "2026-11-01",
-      48.7
-     ],
-     [
-      "Wendrix Digital",
-      "WEND",
-      "NL",
-      "2026-11-01",
-      52
-     ],
-     [
-      "Zelmora Renewables",
-      "ZELM",
-      "DE",
-      "2026-11-01",
-      55.7
-     ],
-     [
-      "Xalvero Assurance",
-      "XALV",
-      "FR",
-      "2026-11-01",
-      58.1
-     ],
-     [
-      "Ulvenor Utilities",
-      "ULVE",
-      "FR",
-      "2026-11-01",
-      58.3
-     ],
-     [
-      "Varkesh Chemicals",
-      "VARK",
-      "DE",
-      "2026-11-01",
-      69
-     ],
-     [
-      "Tolmira Foods",
-      "TOLM",
-      "FR",
-      "2026-11-01",
-      71.7
-     ]
-    ]
-   },
-   "emptyColumns": [],
-   "provenance": {
-    "source": "live",
-    "ms": 14532
+    "ms": 15660
    }
   },
   "Standard|Which EMEA issuers have the lowest environmental pillar score in the latest month?": {
    "tier": "Standard",
    "question": "Which EMEA issuers have the lowest environmental pillar score in the latest month?",
-   "text": "In the latest month (November 2026), Oskerra Software (OSKE, GB) has the lowest environmental pillar score among EMEA issuers, at 33.0. Pelvanto Bank (PELV, DE) is next at 42.9, then Rastelle Petroleum (RAST, GB) at 44.7 and Quorvik Pharma (QUOR, NL) at 48.7.",
-   "sql": "WITH __esg AS (\n  SELECT\n    as_of_month,\n    issuer_id,\n    env_score\n  FROM DATA_PRODUCT_DEMO.PRODUCT.ESG_SCORES\n), __co AS (\n  SELECT\n    country,\n    issuer_id,\n    issuer_name,\n    region,\n    ticker\n  FROM DATA_PRODUCT_DEMO.PRODUCT.COMPANY_REFERENCE\n)\nSELECT\n  c.issuer_name,\n  c.ticker,\n  c.country,\n  e.as_of_month,\n  e.env_score\nFROM __esg AS e\nJOIN __co AS c\n  ON e.issuer_id = c.issuer_id\nWHERE\n  c.region = 'EMEA'\n  AND e.as_of_month = (\n    SELECT\n      MAX(as_of_month)\n    FROM __esg\n  )\nORDER BY\n  e.env_score ASC\nLIMIT 10 /* Generated by Cortex */;",
+   "text": "For November 2026, the latest month, Oskerra Software (OSKE, GB) has the lowest environmental pillar score among EMEA issuers at 33.0. Pelvanto Bank (PELV, DE) is next at 42.9, then Rastelle Petroleum (RAST, GB) at 44.7 and Quorvik Pharma (QUOR, NL) at 48.7; the table below shows the 10 lowest.",
+   "sql": "WITH __esg AS (\n  SELECT\n    as_of_month,\n    issuer_id,\n    env_score\n  FROM DATA_PRODUCT_DEMO.PRODUCT.ESG_SCORES\n), __co AS (\n  SELECT\n    country,\n    issuer_id,\n    issuer_name,\n    region,\n    ticker\n  FROM DATA_PRODUCT_DEMO.PRODUCT.COMPANY_REFERENCE\n)\nSELECT\n  c.issuer_name,\n  c.ticker,\n  c.country,\n  e.as_of_month,\n  e.env_score\nFROM __esg AS e\nLEFT JOIN __co AS c\n  ON e.issuer_id = c.issuer_id\nWHERE\n  c.region = 'EMEA'\n  AND e.as_of_month = (\n    SELECT\n      MAX(as_of_month)\n    FROM __esg\n  )\nORDER BY\n  e.env_score ASC\nLIMIT 10 /* Generated by Cortex */;",
    "table": {
     "columns": [
      "ISSUER_NAME",
@@ -6188,89 +6244,14 @@
    "emptyColumns": [],
    "provenance": {
     "source": "live",
-    "ms": 22350
-   }
-  },
-  "Standard|What was the average closing price of Technology issuers by month in 2026?": {
-   "tier": "Standard",
-   "question": "What was the average closing price of Technology issuers by month in 2026?",
-   "text": "The average closing price for the 7 Technology issuers was $101.92 in January 2026 and $108.91 in November 2026. It was lowest in May at $100.11 and highest in October at $109.43. December isn't included because the data only goes up to 2026-11-27.",
-   "sql": "WITH __px AS (\n  SELECT\n    trade_date,\n    issuer_id,\n    close_px\n  FROM DATA_PRODUCT_DEMO.PRODUCT.DAILY_PRICES\n), __co AS (\n  SELECT\n    issuer_id,\n    sector\n  FROM DATA_PRODUCT_DEMO.PRODUCT.COMPANY_REFERENCE\n)\nSELECT\n  DATE_TRUNC('MONTH', p.trade_date) AS month,\n  AVG(p.close_px) AS avg_close,\n  COUNT(DISTINCT p.issuer_id) AS issuers\nFROM __px AS p\nJOIN __co AS c\n  ON p.issuer_id = c.issuer_id\nWHERE\n  c.sector = 'Technology'\n  AND p.trade_date >= '2026-01-01'\n  AND p.trade_date < '2027-01-01'\nGROUP BY\n  1\nORDER BY\n  1 /* Generated by Cortex */;",
-   "table": {
-    "columns": [
-     "MONTH",
-     "AVG_CLOSE",
-     "ISSUERS"
-    ],
-    "rows": [
-     [
-      "2026-01-01",
-      101.92142857,
-      7
-     ],
-     [
-      "2026-02-01",
-      102.77328571,
-      7
-     ],
-     [
-      "2026-03-01",
-      104.08733766,
-      7
-     ],
-     [
-      "2026-04-01",
-      102.1137013,
-      7
-     ],
-     [
-      "2026-05-01",
-      100.11292517,
-      7
-     ],
-     [
-      "2026-06-01",
-      103.53935065,
-      7
-     ],
-     [
-      "2026-07-01",
-      104.77906832,
-      7
-     ],
-     [
-      "2026-08-01",
-      105.25993197,
-      7
-     ],
-     [
-      "2026-09-01",
-      107.43811688,
-      7
-     ],
-     [
-      "2026-10-01",
-      109.42961039,
-      7
-     ],
-     [
-      "2026-11-01",
-      108.90707143,
-      7
-     ]
-    ]
-   },
-   "emptyColumns": [],
-   "provenance": {
-    "source": "live",
-    "ms": 16966
+    "ms": 15776
    }
   },
   "Premium|What was the average closing price of Technology issuers by month in 2026?": {
    "tier": "Premium",
    "question": "What was the average closing price of Technology issuers by month in 2026?",
-   "text": "The average closing price for Technology issuers was about $101.92 in January 2026 and $108.91 in November 2026. The high was $109.43 in October and the low was $100.11 in May. Each month covers 7 Technology issuers, and there's no data yet after November (the data runs to 2026-11-27).",
-   "sql": "WITH __px AS (\n  SELECT\n    trade_date,\n    issuer_id,\n    close_px\n  FROM DATA_PRODUCT_DEMO.PRODUCT.DAILY_PRICES\n), __co AS (\n  SELECT\n    issuer_id,\n    sector\n  FROM DATA_PRODUCT_DEMO.PRODUCT.COMPANY_REFERENCE\n)\nSELECT\n  DATE_TRUNC('MONTH', p.trade_date) AS month,\n  AVG(p.close_px) AS avg_close,\n  COUNT(DISTINCT p.issuer_id) AS issuers\nFROM __px AS p\nJOIN __co AS c\n  ON p.issuer_id = c.issuer_id\nWHERE\n  c.sector = 'Technology'\n  AND p.trade_date >= '2026-01-01'\n  AND p.trade_date < '2027-01-01'\nGROUP BY\n  1\nORDER BY\n  1 /* Generated by Cortex */;",
+   "text": "Across the 7 Technology issuers, the average closing price rose from about $101.92 in January 2026 to $108.91 in November. It bottomed at $100.11 in May and peaked at $109.43 in October. November only runs to the data's cutoff date of November 27, and there's no December data yet.",
+   "sql": "WITH __px AS (\n  SELECT\n    trade_date,\n    issuer_id,\n    close_px\n  FROM DATA_PRODUCT_DEMO.PRODUCT.DAILY_PRICES\n), __co AS (\n  SELECT\n    issuer_id,\n    sector\n  FROM DATA_PRODUCT_DEMO.PRODUCT.COMPANY_REFERENCE\n)\nSELECT\n  DATE_TRUNC('MONTH', p.trade_date) AS month,\n  AVG(p.close_px) AS avg_close,\n  COUNT(DISTINCT p.issuer_id) AS issuers\nFROM __px AS p\nLEFT JOIN __co AS c\n  ON p.issuer_id = c.issuer_id\nWHERE\n  c.sector = 'Technology'\n  AND p.trade_date >= '2026-01-01'\n  AND p.trade_date < '2027-01-01'\nGROUP BY\n  1\nORDER BY\n  1 /* Generated by Cortex */;",
    "table": {
     "columns": [
      "MONTH",
@@ -6338,17 +6319,17 @@
    "emptyColumns": [],
    "provenance": {
     "source": "live",
-    "ms": 17034
+    "ms": 12072
    }
   },
   "Basic|What was the average closing price of Technology issuers by month in 2026?": {
    "tier": "Basic",
    "question": "What was the average closing price of Technology issuers by month in 2026?",
-   "text": "The average closing price for Technology issuers rose from about $104.69 in August 2026 to a peak of about $109.43 in October, then dipped slightly to about $108.91 in November. The data only covers August to November 2026, so earlier months aren't available. Each month includes the same 7 Technology issuers.",
-   "sql": "WITH __px AS (\n  SELECT\n    trade_date,\n    issuer_id,\n    close_px\n  FROM DATA_PRODUCT_DEMO.PRODUCT.DAILY_PRICES\n), __co AS (\n  SELECT\n    issuer_id,\n    sector\n  FROM DATA_PRODUCT_DEMO.PRODUCT.COMPANY_REFERENCE\n)\nSELECT\n  DATE_TRUNC('MONTH', p.trade_date) AS trade_month,\n  AVG(p.close_px) AS avg_close,\n  COUNT(DISTINCT p.issuer_id) AS issuers\nFROM __px AS p\nJOIN __co AS c\n  ON p.issuer_id = c.issuer_id\nWHERE\n  c.sector = 'Technology'\n  AND p.trade_date >= '2026-01-01'\n  AND p.trade_date < '2027-01-01'\nGROUP BY\n  1\nORDER BY\n  1 /* Generated by Cortex */;",
+   "text": "For the 7 Technology issuers, the average closing price went from about $104.69 in August 2026 to a high of $109.43 in October, then dipped slightly to $108.91 in November. The 2026 price data only starts in August, so there are no averages for January through July. November only covers trading days up to the data's as-of date of November 27.",
+   "sql": "WITH __px AS (\n  SELECT\n    trade_date,\n    issuer_id,\n    close_px\n  FROM DATA_PRODUCT_DEMO.PRODUCT.DAILY_PRICES\n), __co AS (\n  SELECT\n    issuer_id,\n    sector\n  FROM DATA_PRODUCT_DEMO.PRODUCT.COMPANY_REFERENCE\n)\nSELECT\n  DATE_TRUNC('MONTH', px.trade_date) AS month,\n  AVG(px.close_px) AS avg_close,\n  COUNT(DISTINCT px.issuer_id) AS issuers\nFROM __px AS px\nJOIN __co AS co\n  ON px.issuer_id = co.issuer_id\nWHERE\n  co.sector = 'Technology'\n  AND px.trade_date >= '2026-01-01'\n  AND px.trade_date < '2027-01-01'\nGROUP BY\n  1\nORDER BY\n  1 /* Generated by Cortex */;",
    "table": {
     "columns": [
-     "TRADE_MONTH",
+     "MONTH",
      "AVG_CLOSE",
      "ISSUERS"
     ],
@@ -6378,7 +6359,94 @@
    "emptyColumns": [],
    "provenance": {
     "source": "live",
-    "ms": 17412
+    "ms": 12804
+   }
+  },
+  "Standard|What was the average closing price of Technology issuers by month in 2026?": {
+   "tier": "Standard",
+   "question": "What was the average closing price of Technology issuers by month in 2026?",
+   "text": "In 2026, the average closing price for Technology issuers went from about $101.92 in January to $108.91 in November, with a high of about $109.43 in October and a low of about $100.11 in May. Each month covers the same 7 Technology issuers, and there's no December data yet because the data runs through 2026-11-27.",
+   "sql": "WITH __px AS (\n  SELECT\n    trade_date,\n    issuer_id,\n    close_px\n  FROM DATA_PRODUCT_DEMO.PRODUCT.DAILY_PRICES\n), __co AS (\n  SELECT\n    issuer_id,\n    sector\n  FROM DATA_PRODUCT_DEMO.PRODUCT.COMPANY_REFERENCE\n)\nSELECT\n  DATE_TRUNC('MONTH', p.trade_date) AS month_start,\n  AVG(p.close_px) AS avg_close,\n  COUNT(DISTINCT p.issuer_id) AS issuers,\n  COUNT(*) AS obs\nFROM __px AS p\nJOIN __co AS c\n  ON p.issuer_id = c.issuer_id\nWHERE\n  c.sector = 'Technology'\n  AND p.trade_date >= '2026-01-01'\n  AND p.trade_date < '2027-01-01'\nGROUP BY\n  1\nORDER BY\n  1 /* Generated by Cortex */;",
+   "table": {
+    "columns": [
+     "MONTH_START",
+     "AVG_CLOSE",
+     "ISSUERS",
+     "OBS"
+    ],
+    "rows": [
+     [
+      "2026-01-01",
+      101.92142857,
+      7,
+      154
+     ],
+     [
+      "2026-02-01",
+      102.77328571,
+      7,
+      140
+     ],
+     [
+      "2026-03-01",
+      104.08733766,
+      7,
+      154
+     ],
+     [
+      "2026-04-01",
+      102.1137013,
+      7,
+      154
+     ],
+     [
+      "2026-05-01",
+      100.11292517,
+      7,
+      147
+     ],
+     [
+      "2026-06-01",
+      103.53935065,
+      7,
+      154
+     ],
+     [
+      "2026-07-01",
+      104.77906832,
+      7,
+      161
+     ],
+     [
+      "2026-08-01",
+      105.25993197,
+      7,
+      147
+     ],
+     [
+      "2026-09-01",
+      107.43811688,
+      7,
+      154
+     ],
+     [
+      "2026-10-01",
+      109.42961039,
+      7,
+      154
+     ],
+     [
+      "2026-11-01",
+      108.90707143,
+      7,
+      140
+     ]
+    ]
+   },
+   "emptyColumns": [],
+   "provenance": {
+    "source": "live",
+    "ms": 17327
    }
   }
  }
