@@ -33,6 +33,7 @@
   a { color: inherit; }
   code { font-family: var(--font-mono); font-size: .85em; background: var(--surface-2); padding: .05em .35em; border-radius: 4px; }
   :focus-visible { outline: 2px solid var(--jade); outline-offset: 2px; }
+  ::placeholder { color: var(--muted); opacity: 1; }
 }
 
 @layer components {
@@ -42,7 +43,7 @@
   .muted { color: var(--muted); }
   .serif { font-family: var(--font-serif); font-weight: 400; letter-spacing: -.01em; }
   .tabular { font-variant-numeric: tabular-nums; }
-  .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .eyebrow { font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 
   .btn { display: inline-flex; align-items: center; gap: .4rem; padding: .45rem .8rem; border-radius: 9px; font-size: .85rem; font-weight: 600;
     border: 1px solid var(--border); background: var(--surface); color: var(--ink); cursor: pointer; transition: background .15s, border-color .15s; }
@@ -64,10 +65,11 @@
   .tab[aria-current="page"] { color: var(--jade); background: var(--jade-soft); }
 
   .tbl { width: 100%; border-collapse: collapse; font-size: .84rem; }
-  .tbl th { text-align: left; font-size: 11px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--muted);
+  .tbl th { text-align: left; font-size: 12px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--muted);
     padding: .55rem .7rem; border-bottom: 1px solid var(--border); background: var(--surface-2); white-space: nowrap; }
   .tbl td { padding: .55rem .7rem; border-bottom: 1px solid var(--border); vertical-align: top; }
   .tbl tr:last-child td { border-bottom: 0; }
+  @media (max-width: 639px) { .tbl th, .tbl td { padding-inline: .4rem; } .tbl th { letter-spacing: .02em; } }
   .tbl tbody tr.clickable { cursor: pointer; }
   .tbl tbody tr.clickable:hover td { background: var(--surface-2); }
   .scroll-x { position: relative; overflow-x: auto; max-width: 100%; }

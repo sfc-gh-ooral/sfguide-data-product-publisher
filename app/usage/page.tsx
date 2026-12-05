@@ -56,7 +56,7 @@ function ConsumerDrawer({ id, onClose }: { id: string | null; onClose: () => voi
           <div className="grid grid-cols-3 gap-2">
             <div className="inset p-3"><div className="eyebrow">Reads, 30 days</div><div className="serif text-2xl tabular">{fmt(c.reads30d)}</div></div>
             <div className="inset p-3"><div className="eyebrow">vs prior</div><div className="serif text-2xl tabular" style={{ color: (c.changePct ?? 0) < -30 ? 'var(--danger)' : undefined }}>{c.changePct == null ? '—' : `${c.changePct > 0 ? '+' : ''}${c.changePct}%`}</div></div>
-            <div className="inset p-3"><div className="eyebrow">Renewal</div><div className="serif text-2xl tabular">{c.daysToRenewal}d</div><div className="text-[11px] muted">{c.renewalDate}</div></div>
+            <div className="inset p-3"><div className="eyebrow">Renewal</div><div className="serif text-2xl tabular">{c.daysToRenewal}d</div><div className="text-xs muted">{c.renewalDate}</div></div>
           </div>
           <div>
             <div className="eyebrow mb-2">Weekly reads since June</div>
@@ -76,11 +76,11 @@ function ConsumerDrawer({ id, onClose }: { id: string | null; onClose: () => voi
             <div className="eyebrow mb-2">Most-read columns, last 30 days</div>
             <div className="card scroll-x">
               <table className="tbl">
-                <thead><tr><th>Column</th><th>Tier</th><th className="text-right">Reads</th></tr></thead>
+                <thead><tr><th>Column</th><th className="text-right">Reads</th></tr></thead>
                 <tbody>{d.topColumns.map((t) => (
                   <tr key={t.table + t.column}>
-                    <td><code className="text-[11px]">{t.table}.{t.column}</code>{t.masked && <div className="mt-1"><span className="masked">returned masked</span></div>}</td>
-                    <td><TierPill tier={t.minTier} /></td><td className="text-right tabular">{fmt(t.reads30d)}</td>
+                    <td><code className="text-xs break-all">{t.table}.{t.column}</code><div className="mt-1 flex flex-wrap gap-1"><TierPill tier={t.minTier} />{t.masked && <span className="masked">returned masked</span>}</div></td>
+                    <td className="text-right tabular">{fmt(t.reads30d)}</td>
                   </tr>))}</tbody>
               </table>
             </div>
@@ -159,7 +159,7 @@ export default function UsagePage() {
                     </div>
                     <div className="font-semibold">{TABLE_LABEL[s.subject] ?? s.subject}</div>
                     <div className="text-sm text-2 mt-0.5">{s.evidence}</div>
-                    <div className="text-[11px] muted mt-2">{S.title}</div>
+                    <div className="text-xs muted mt-2">{S.title}</div>
                   </>
                 );
                 return clickable
@@ -178,12 +178,27 @@ export default function UsagePage() {
           <section className="card p-5" aria-labelledby="cons-h">
             <h2 id="cons-h" className="serif text-2xl mb-1">Subscribers</h2>
             <p className="text-sm text-2 mb-3">Select a subscriber for its trend and most-read columns.</p>
-            <div className="scroll-x">
+            <ul className="md:hidden space-y-2">
+              {rows.map((c) => (
+                <li key={c.consumerId}>
+                  <button className="inset w-full text-left p-3" onClick={() => setOpen(c.consumerId)}>
+                    <div className="flex items-center justify-between gap-2"><span className="font-medium">{c.consumerName}</span><TierPill tier={c.tier} /></div>
+                    <div className="text-xs muted mb-2">{c.segment} · {c.region}</div>
+                    <dl className="grid grid-cols-2 gap-x-3 gap-y-1 text-sm">
+                      <dt className="text-2">Reads 30d</dt><dd className="text-right tabular">{fmt(c.reads30d)}</dd>
+                      <dt className="text-2">Change</dt><dd className="text-right tabular" style={{ color: (c.changePct ?? 0) <= -50 ? 'var(--danger)' : undefined }}>{c.changePct}%</dd>
+                      <dt className="text-2">Masked reads</dt><dd className="text-right tabular">{fmt(c.maskedReads30d ?? 0)}</dd>
+                      <dt className="text-2">Renewal</dt><dd className="text-right tabular">{c.daysToRenewal}d</dd>
+                    </dl>
+                  </button>
+                </li>))}
+            </ul>
+            <div className="scroll-x hidden md:block">
               <table className="tbl min-w-[760px]">
                 <thead><tr>{th('consumerName', 'Subscriber')}{th('tier', 'Tier')}<th>Region</th>{th('reads30d', 'Reads 30d', true)}{th('changePct', 'Change', true)}{th('maskedReads30d', 'Masked reads', true)}{th('daysToRenewal', 'Renewal', true)}</tr></thead>
                 <tbody>{rows.map((c) => (
-                  <tr key={c.consumerId} className="clickable" onClick={() => setOpen(c.consumerId)} tabIndex={0} onKeyDown={(e) => { if (e.key === 'Enter') setOpen(c.consumerId); }}>
-                    <td className="font-medium">{c.consumerName}<div className="text-[11px] muted">{c.segment}</div></td>
+                  <tr key={c.consumerId} className="clickable" onClick={() => setOpen(c.consumerId)} tabIndex={0} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setOpen(c.consumerId); } }}>
+                    <td className="font-medium">{c.consumerName}<div className="text-xs muted">{c.segment}</div></td>
                     <td><TierPill tier={c.tier} /></td><td className="text-2">{c.region}</td>
                     <td className="text-right tabular">{fmt(c.reads30d)}</td>
                     <td className="text-right tabular" style={{ color: (c.changePct ?? 0) <= -50 ? 'var(--danger)' : undefined }}>
@@ -215,11 +230,10 @@ export default function UsagePage() {
               <p className="text-sm text-2 mb-3">Least-read first. Zero-read columns are candidates to retire.</p>
               <div className="scroll-x max-h-[360px] overflow-y-auto">
                 <table className="tbl">
-                  <thead><tr><th>Column</th><th>Tier</th><th className="text-right">Reads</th><th className="text-right">Subscribers</th></tr></thead>
+                  <thead><tr><th>Column</th><th className="text-right">Reads</th><th className="text-right">Subs</th></tr></thead>
                   <tbody>{[...u.columns].sort((a, b) => a.reads90d - b.reads90d).map((c) => (
                     <tr key={c.table + c.column}>
-                      <td><code className="text-[11px]">{c.table}.{c.column}</code>{c.maskedReads90d > 0 && <div className="mt-1"><span className="masked">{fmt(c.maskedReads90d)} masked</span></div>}</td>
-                      <td><TierPill tier={c.minTier} /></td>
+                      <td><code className="text-xs break-all">{c.table}.{c.column}</code><div className="mt-1 flex flex-wrap gap-1"><TierPill tier={c.minTier} />{c.maskedReads90d > 0 && <span className="masked">{fmt(c.maskedReads90d)} masked</span>}</div></td>
                       <td className="text-right tabular" style={{ color: c.reads90d === 0 ? 'var(--danger)' : undefined }}>{fmt(c.reads90d)}</td>
                       <td className="text-right tabular">{c.consumers90d}</td>
                     </tr>))}</tbody>

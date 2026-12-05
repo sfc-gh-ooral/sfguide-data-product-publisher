@@ -42,7 +42,7 @@ export function Reasoning({ kind, tier = 'Premium' }: { kind: ReasoningKind; tie
     <div className="reasoning fade-up" role="status" aria-live="polite">
       <div className="flex items-center justify-between gap-3 mb-2">
         <span className="text-xs font-semibold" style={{ color: 'var(--jade)' }}>Working</span>
-        <span className="text-[11px] muted tabular">{(elapsed / 1000).toFixed(1)}s</span>
+        <span className="text-xs muted tabular">{(elapsed / 1000).toFixed(1)}s</span>
       </div>
       <ol className="space-y-1.5">
         {steps.map((s, i) => {
