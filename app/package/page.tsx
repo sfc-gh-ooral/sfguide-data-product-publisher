@@ -198,7 +198,7 @@ function SemanticCard() {
           {([['Dimensions', s.dimensions], ['Facts', s.facts], ['Metrics', s.metrics]] as const).map(([k, v]) => (
             <div key={k} className="mb-3">
               <div className="eyebrow mb-1">{k} · {v.length}</div>
-              <div className="flex flex-wrap gap-1">{v.map((x) => <code key={x} className="text-[11px]">{x}</code>)}</div>
+              <div className="flex flex-wrap gap-1">{v.map((x) => <code key={x} className="text-xs">{x}</code>)}</div>
             </div>
           ))}
           <Link href="/preview" className="btn">Ask it as a consumer →</Link>

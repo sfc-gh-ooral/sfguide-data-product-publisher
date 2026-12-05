@@ -4,6 +4,7 @@
 import { AlertTriangle, FlaskConical, Zap, X } from 'lucide-react';
 import { useEffect } from 'react';
 import { createPortal } from 'react-dom';
+import { useDialogKeys } from '@/lib/use-dialog-keys';
 import type { Provenance, Tier } from '@/lib/dpp-data';
 import { TIERS } from '@/lib/dpp-data';
 
@@ -84,12 +85,7 @@ export function Masked() {
 
 /** Right-hand drill-down drawer, portalled to body so the sticky header never covers it. */
 export function Drawer({ open, onClose, title, children }: { open: boolean; onClose: () => void; title: string; children: React.ReactNode }) {
-  useEffect(() => {
-    if (!open) return;
-    const k = (e: KeyboardEvent) => { if (e.key === 'Escape') onClose(); };
-    window.addEventListener('keydown', k);
-    return () => { window.removeEventListener('keydown', k); };
-  }, [open, onClose]);
+  useDialogKeys(open, onClose);
   if (!open || typeof document === 'undefined') return null;
   return createPortal(
     <div className="fixed inset-0 z-50 flex justify-end" style={{ background: 'rgba(10,14,12,.45)' }} onClick={onClose}>

@@ -1,7 +1,7 @@
 'use client';
 
 import { CalendarClock, Database, Layers, Share2 } from 'lucide-react';
-import { useState } from 'react';
+import { Fragment, useState } from 'react';
 import { Drawer, ErrorBox, Kpi, PageHeader, Skeleton, SourceTag, TIER_COLOR, TierPill, fmt, usd } from '@/components/ui';
 import { useAsync } from '@/components/useAsync';
 import { data } from '@/lib/client';
@@ -94,7 +94,7 @@ export default function CatalogPage() {
                     <h3 className="font-semibold">{t.displayName}</h3>
                     <span className="pill pill-line">from {t.minTier}</span>
                   </div>
-                  <code className="text-[11px]">PRODUCT.{t.table}</code>
+                  <code className="text-xs">PRODUCT.{t.table}</code>
                   <p className="text-sm text-2 my-3">{t.description}</p>
                   <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-2 mb-3">
                     <span className="inline-flex items-center gap-1"><CalendarClock className="w-3.5 h-3.5" aria-hidden />{t.cadence}{t.latestDate ? ` · latest ${t.latestDate}` : ''}</span>
@@ -114,7 +114,23 @@ export default function CatalogPage() {
               </div>
             </div>
             <p className="text-sm text-2 mb-4">What each subscriber can read, derived from its tier. Partial means some columns come back masked.</p>
-            <div className="scroll-x">
+            <ul className="md:hidden space-y-2">
+              {[...new Set(c.entitlements.map((e) => e.consumerId))].map((id) => {
+                const rows = c.entitlements.filter((e) => e.consumerId === id);
+                return (
+                  <li key={id} className="inset p-3">
+                    <div className="flex items-center justify-between gap-2 mb-2"><span className="font-medium">{rows[0].consumerName}</span><TierPill tier={rows[0].tier as Tier} /></div>
+                    <dl className="grid grid-cols-[1fr_auto] gap-y-1 text-sm items-center">
+                      {c.tables.map((t) => {
+                        const a = rows.find((r) => r.table === t.table)?.access ?? 'None';
+                        return <Fragment key={t.table}><dt className="text-2">{t.displayName}</dt><dd><span className="pill" style={ACCESS_STYLE[a]}>{a}</span></dd></Fragment>;
+                      })}
+                    </dl>
+                  </li>
+                );
+              })}
+            </ul>
+            <div className="scroll-x hidden md:block">
               <table className="tbl min-w-[720px]">
                 <thead><tr><th>Subscriber</th><th>Tier</th>{c.tables.map((t) => <th key={t.table}>{t.displayName}</th>)}</tr></thead>
                 <tbody>
@@ -150,7 +166,7 @@ export default function CatalogPage() {
                 <tbody>
                   {open.columns.map((col) => (
                     <tr key={col.column}>
-                      <td><code className="text-[11px]">{col.column}</code><div className="text-[11px] muted mt-0.5">{col.dataType}</div></td>
+                      <td><code className="text-xs">{col.column}</code><div className="text-xs muted mt-0.5">{col.dataType}</div></td>
                       <td><TierPill tier={col.minTier} /></td>
                       <td className="text-2">{col.description}</td>
                     </tr>

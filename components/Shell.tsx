@@ -38,7 +38,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
             <Mark />
             <span className="leading-tight">
               <span className="block text-[13.5px] sm:text-[15px] font-semibold whitespace-nowrap">Data Product Publisher</span>
-              <span className="hidden sm:block text-[11px] muted">Northwind Data · provider workspace</span>
+              <span className="hidden sm:block text-xs muted">Northwind Data · provider workspace</span>
             </span>
           </Link>
           <nav aria-label="Main" className="hidden lg:flex items-center gap-1 mx-auto">{nav}</nav>

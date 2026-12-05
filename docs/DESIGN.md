@@ -55,3 +55,9 @@ Accents are darkened in light mode so they pass WCAG AA as text on tinted pills.
 - No dark-first control-room look, no left navigation rail, no saffron, burgundy, vermilion,
   cobalt, harbor/raspberry or lime accents, and no Space Grotesk / IBM Plex / Fraunces type.
 - No glassy translucent headers (they smear in screenshots).
+
+## Phone and accessibility
+- Below `md`, the entitlement matrix and subscriber table become stacked rows so every key number is visible without horizontal scroll; tables return at `md+`.
+- Every dialog and drawer (including the Live-setup help) uses `lib/use-dialog-keys.ts`: Escape closes, focus moves in, focus returns to the opener.
+- Clickable table rows are keyboard-operable (Enter and Space); phone rows are real buttons.
+- Input placeholders use the `--muted` token (AA contrast on the surface).
